@@ -27,27 +27,9 @@
     <!-- jQuery -->
     <script src="assets/js/jquery-1.12.4.min.js"></script>
 
-    <!-- Shared Preloader -->
-    <link href="../shared/css/preloader.css" rel="stylesheet">
 </head>
 
 <body>
-    <!-- ==============================================
-         ANBU TRADERS — VIDEO PRELOADER TO NAVBAR LOGO TRANSITION
-         ============================================== -->
-    <div id="anbu-preloader" class="anbu-preloader" aria-hidden="true" role="status" aria-label="Loading Anbu Traders Sheets and Pipes">
-        <div id="anbu-preloader-backdrop" class="anbu-preloader-backdrop"></div>
-        <div id="anbu-video-wrapper" class="anbu-video-wrapper">
-            <video id="anbu-preloader-video" class="anbu-preloader-video" playsinline muted autoplay preload="auto">
-                <source src="../logo_animations/Create_logo_animation_for_website_20261024104721_clean_1792819090870.webm" type="video/webm">
-            </video>
-        </div>
-        <div id="anbu-flying-logo-wrapper" class="anbu-flying-logo-wrapper" style="display: none;">
-            <img id="anbu-flying-logo" class="anbu-flying-logo" src="../img/ANUBU STEEL.png" alt="Anbu Traders Logo">
-            <img id="anbu-flying-logo-target" class="anbu-flying-logo anbu-flying-logo-target" src="assets/img/logos11.png" alt="Anbu Traders Pipes and Sheets Logo" style="display: none;">
-        </div>
-    </div>
-
     <!-- Topbar Start -->
     <div class="anbu-topbar">
         <div class="container">
@@ -1057,7 +1039,7 @@
     <!-- Mobile Drawer Navigation -->
     <div class="modal fade" id="mobileNavModal" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-fullscreen-sm-down">
-            <div class="modal-content" style="background: #020C1B; color: #FFFFFF;">
+            <div class="modal-content" style="background: #00315E; color: #FFFFFF;">
                 <div class="modal-header border-0 pb-0">
                     <img src="assets/img/logos11.png" alt="Anbu Traders" style="height: 48px;">
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
@@ -1327,11 +1309,11 @@
             const content = `
                 <div class="text-center mb-3">
                     <img src="${data.image}" alt="${data.title}" style="height: 180px; width: 100%; object-fit: cover; border-radius: 14px; margin-bottom: 16px;">
-                    <h4 class="fw-bold text-navy" style="color: #062B5B;">${data.title}</h4>
+                    <h4 class="fw-bold text-navy" style="color: #004C93;">${data.title}</h4>
                     <p class="text-muted" style="font-size: 14px;">${data.description}</p>
                 </div>
                 <div class="bg-light p-3 rounded-3 mb-4">
-                    <h6 class="fw-bold mb-3" style="color: #062B5B;"><i class="las la-sliders-h text-orange me-1"></i> Technical Specifications</h6>
+                    <h6 class="fw-bold mb-3" style="color: #004C93;"><i class="las la-sliders-h text-orange me-1"></i> Technical Specifications</h6>
                     ${specsHtml}
                 </div>
                 <div class="text-center">
@@ -1443,6 +1425,5 @@
             }
         });
     </script>
-    <script src="../shared/js/preloader.js"></script>
 </body>
 </html>

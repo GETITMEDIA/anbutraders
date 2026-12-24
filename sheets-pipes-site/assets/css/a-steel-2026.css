@@ -1,34 +1,34 @@
 /* ==========================================================================
    ANBU TRADERS — A-STEEL (SHEETS & STRUCTURAL STEEL)
    MODERN INDUSTRIAL DESIGN SYSTEM (MATCHING REFERENCE DESIGN)
-   Colors: Navy Blue (#062B5B), White (#FFFFFF), Industrial Orange (#FF6500)
+   Colors: Navy Blue (#004C93), White (#FFFFFF), Industrial Orange (#DA251C)
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  --primary-navy: #062B5B;
-  --primary-navy-dark: #03162F;
-  --primary-navy-deep: #020D1D;
-  --primary-orange: #FF6500;
-  --primary-orange-light: #FF7D29;
-  --primary-orange-dark: #E05500;
-  --primary-orange-glow: rgba(255, 101, 0, 0.35);
+  --primary-navy: #004C93;
+  --primary-navy-dark: #00315E;
+  --primary-navy-deep: #00315E;
+  --primary-orange: #DA251C;
+  --primary-orange-light: #E5453C;
+  --primary-orange-dark: #B91E17;
+  --primary-orange-glow: rgba(218, 37, 28, 0.35);
   --body-bg: #F8FAFC;
   --card-bg: #FFFFFF;
   --card-border: #E2E8F0;
   --text-dark: #0F172A;
-  --text-navy: #062B5B;
+  --text-navy: #004C93;
   --text-muted: #64748B;
   --text-light: #94A3B8;
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
   --radius-full: 9999px;
-  --shadow-sm: 0 2px 8px rgba(6, 43, 91, 0.04);
-  --shadow-md: 0 8px 24px -4px rgba(6, 43, 91, 0.08);
-  --shadow-lg: 0 16px 36px -6px rgba(6, 43, 91, 0.12);
-  --shadow-orange: 0 8px 25px rgba(255, 101, 0, 0.32);
+  --shadow-sm: 0 2px 8px rgba(0, 76, 147, 0.04);
+  --shadow-md: 0 8px 24px -4px rgba(0, 76, 147, 0.08);
+  --shadow-lg: 0 16px 36px -6px rgba(0, 76, 147, 0.12);
+  --shadow-orange: 0 8px 25px rgba(218, 37, 28, 0.32);
   --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
@@ -136,7 +136,7 @@ a {
 /* ── Header & Navigation ── */
 .anbu-navbar {
   background: #FFFFFF !important;
-  box-shadow: 0 4px 20px rgba(6, 43, 91, 0.06);
+  box-shadow: 0 4px 20px rgba(0, 76, 147, 0.06);
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -286,21 +286,21 @@ a {
   color: #FFFFFF !important;
   border-color: var(--primary-navy) !important;
   transform: translateY(-2px);
-  box-shadow: 0 4px 14px rgba(6, 43, 91, 0.15);
+  box-shadow: 0 4px 14px rgba(0, 76, 147, 0.15);
 }
 
 .anbu-btn-enquiry {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: linear-gradient(135deg, #FF6500 0%, #EA580C 100%) !important;
+  background: linear-gradient(135deg, #DA251C 0%, #DA251C 100%) !important;
   color: #FFFFFF !important;
   font-family: var(--font-heading) !important;
   font-weight: 700 !important;
   font-size: 13.5px !important;
   padding: 9px 22px !important;
   border-radius: var(--radius-full) !important;
-  box-shadow: 0 4px 14px rgba(234, 88, 12, 0.32);
+  box-shadow: 0 4px 14px rgba(218, 37, 28, 0.32);
   border: none !important;
   transition: var(--transition);
   white-space: nowrap;
@@ -310,7 +310,7 @@ a {
   background: var(--primary-orange-dark) !important;
   color: #FFFFFF !important;
   transform: translateY(-2px);
-  box-shadow: 0 10px 28px rgba(255, 101, 0, 0.45);
+  box-shadow: 0 10px 28px rgba(218, 37, 28, 0.45);
 }
 
 /* Mobile Toggle Hamburger */
@@ -327,7 +327,7 @@ a {
 /* ── Hero Carousel Section (3 Slides) ── */
 .anbu-hero-carousel-section {
   position: relative;
-  background-color: #020C1B;
+  background-color: #00315E;
   overflow: hidden;
 }
 
@@ -346,19 +346,19 @@ a {
 
 .anbu-hero-slide-1 {
   background-image: 
-    linear-gradient(90deg, #020C1B 0%, rgba(2, 12, 27, 0.94) 30%, rgba(2, 12, 27, 0.52) 48%, rgba(2, 12, 27, 0.05) 68%, transparent 100%),
+    linear-gradient(90deg, #00315E 0%, rgba(0, 49, 94, 0.94) 30%, rgba(0, 49, 94, 0.52) 48%, rgba(0, 49, 94, 0.05) 68%, transparent 100%),
     url('../img/slider/anbu-hero-industrial-banner.jpg');
 }
 
 .anbu-hero-slide-2 {
   background-image: 
-    linear-gradient(90deg, #020C1B 0%, rgba(2, 12, 27, 0.94) 30%, rgba(2, 12, 27, 0.52) 48%, rgba(2, 12, 27, 0.05) 68%, transparent 100%),
+    linear-gradient(90deg, #00315E 0%, rgba(0, 49, 94, 0.94) 30%, rgba(0, 49, 94, 0.52) 48%, rgba(0, 49, 94, 0.05) 68%, transparent 100%),
     url('../img/slider/anbu-hero-gi-pipes.jpg');
 }
 
 .anbu-hero-slide-3 {
   background-image: 
-    linear-gradient(90deg, #020C1B 0%, rgba(2, 12, 27, 0.94) 30%, rgba(2, 12, 27, 0.52) 48%, rgba(2, 12, 27, 0.05) 68%, transparent 100%),
+    linear-gradient(90deg, #00315E 0%, rgba(0, 49, 94, 0.94) 30%, rgba(0, 49, 94, 0.52) 48%, rgba(0, 49, 94, 0.05) 68%, transparent 100%),
     url('../img/slider/anbu-hero-puf-panels.jpg');
 }
 
@@ -374,7 +374,7 @@ a {
   top: 50%;
   transform: translateY(-50%);
   border-radius: 50%;
-  background: rgba(2, 12, 27, 0.45);
+  background: rgba(0, 49, 94, 0.45);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.2);
   color: #FFFFFF;
@@ -401,7 +401,7 @@ a {
   color: #FFFFFF;
   opacity: 1;
   transform: translateY(-50%) scale(1.06);
-  box-shadow: 0 6px 18px rgba(255, 101, 0, 0.4);
+  box-shadow: 0 6px 18px rgba(218, 37, 28, 0.4);
 }
 
 .anbu-hero-container {
@@ -414,8 +414,8 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(255, 101, 0, 0.12);
-  border: 1px solid rgba(255, 101, 0, 0.38);
+  background: rgba(218, 37, 28, 0.12);
+  border: 1px solid rgba(218, 37, 28, 0.38);
   backdrop-filter: blur(8px);
   padding: 6px 16px;
   border-radius: var(--radius-full);
@@ -424,7 +424,7 @@ a {
   font-weight: 700;
   letter-spacing: 1.1px;
   text-transform: uppercase;
-  color: #FFA56E;
+  color: #E5453C;
   margin-bottom: 18px;
 }
 
@@ -467,7 +467,7 @@ a {
   background: var(--primary-orange);
   border-radius: 4px;
   margin: 18px 0 26px;
-  box-shadow: 0 0 10px rgba(255, 101, 0, 0.6);
+  box-shadow: 0 0 10px rgba(218, 37, 28, 0.6);
 }
 
 .anbu-hero-subtext {
@@ -499,7 +499,7 @@ a {
   font-size: 15.5px;
   padding: 14px 34px;
   border-radius: var(--radius-full);
-  box-shadow: 0 10px 30px rgba(255, 101, 0, 0.45);
+  box-shadow: 0 10px 30px rgba(218, 37, 28, 0.45);
   border: none;
   transition: var(--transition);
 }
@@ -508,7 +508,7 @@ a {
   background: var(--primary-orange-dark) !important;
   color: #FFFFFF !important;
   transform: translateY(-3px);
-  box-shadow: 0 14px 36px rgba(255, 101, 0, 0.6);
+  box-shadow: 0 14px 36px rgba(218, 37, 28, 0.6);
 }
 
 .anbu-btn-glass {
@@ -546,7 +546,7 @@ a {
   background: #FFFFFF;
   border-radius: var(--radius-lg);
   padding: 26px 36px;
-  box-shadow: 0 16px 40px rgba(6, 43, 91, 0.08);
+  box-shadow: 0 16px 40px rgba(0, 76, 147, 0.08);
   border: 1px solid var(--card-border);
 }
 
@@ -561,7 +561,7 @@ a {
   width: 52px;
   height: 52px;
   border-radius: 14px;
-  background: rgba(255, 101, 0, 0.1);
+  background: rgba(218, 37, 28, 0.1);
   color: var(--primary-orange);
   display: flex;
   align-items: center;
@@ -595,7 +595,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(255, 101, 0, 0.1);
+  background: rgba(218, 37, 28, 0.1);
   color: var(--primary-orange);
   font-family: var(--font-heading);
   font-size: 12px;
@@ -656,7 +656,7 @@ a {
   z-index: 2;
   border-radius: 24px;
   overflow: hidden;
-  box-shadow: 0 20px 45px rgba(6, 43, 91, 0.12);
+  box-shadow: 0 20px 45px rgba(0, 76, 147, 0.12);
   background: #FFFFFF;
 }
 
@@ -676,7 +676,7 @@ a {
   border-radius: 18px;
   overflow: hidden;
   border: 5px solid #FFFFFF;
-  box-shadow: 0 16px 36px rgba(6, 43, 91, 0.18);
+  box-shadow: 0 16px 36px rgba(0, 76, 147, 0.18);
   z-index: 4;
   background: #FFFFFF;
   transition: var(--transition);
@@ -684,7 +684,7 @@ a {
 
 .anbu-about-inset-img-wrap:hover {
   transform: scale(1.04);
-  box-shadow: 0 20px 45px rgba(6, 43, 91, 0.25);
+  box-shadow: 0 20px 45px rgba(0, 76, 147, 0.25);
 }
 
 .anbu-about-inset-img {
@@ -702,7 +702,7 @@ a {
   color: #FFFFFF;
   padding: 12px 20px;
   border-radius: 16px;
-  box-shadow: 0 12px 30px rgba(255, 101, 0, 0.42);
+  box-shadow: 0 12px 30px rgba(218, 37, 28, 0.42);
   display: inline-flex;
   align-items: center;
   gap: 12px;
@@ -755,21 +755,21 @@ a {
   border: 1px solid #EEF2F6;
   border-radius: 16px;
   padding: 14px 16px;
-  box-shadow: 0 4px 16px rgba(6, 43, 91, 0.03);
+  box-shadow: 0 4px 16px rgba(0, 76, 147, 0.03);
   transition: var(--transition);
 }
 
 .anbu-about-feature-box:hover {
   transform: translateY(-3px);
-  border-color: rgba(255, 101, 0, 0.35);
-  box-shadow: 0 10px 24px rgba(6, 43, 91, 0.08);
+  border-color: rgba(218, 37, 28, 0.35);
+  box-shadow: 0 10px 24px rgba(0, 76, 147, 0.08);
 }
 
 .anbu-about-feature-icon {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: #FFF4EC;
+  background: #FDF2F2;
   color: var(--primary-orange);
   display: flex;
   align-items: center;
@@ -824,7 +824,7 @@ a {
   background: #F8FAFC;
   border-color: var(--primary-navy);
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(6, 43, 91, 0.08);
+  box-shadow: 0 6px 18px rgba(0, 76, 147, 0.08);
 }
 
 /* ── Business Statistics Bar (2026 Elevated Floating Aurora Card) ── */
@@ -836,12 +836,12 @@ a {
 
 .anbu-stats-card.gradient-border-card {
   position: relative;
-  background: linear-gradient(125deg, #062B5B 0%, #1e1b4b 18%, #701a75 38%, #c2410c 58%, #0284c7 78%, #062B5B 100%) !important;
+  background: linear-gradient(125deg, #004C93 0%, #00315E 18%, #00315E 38%, #B91E17 58%, #004C93 78%, #004C93 100%) !important;
   background-size: 320% 320% !important;
   animation: fullContainerGradientFlow 9s ease infinite !important;
   border-radius: 22px;
   padding: 38px 24px;
-  box-shadow: 0 18px 45px rgba(6, 43, 91, 0.35), 0 0 40px rgba(243, 106, 33, 0.35), 0 0 55px rgba(0, 192, 255, 0.25) !important;
+  box-shadow: 0 18px 45px rgba(0, 76, 147, 0.35), 0 0 40px rgba(218, 37, 28, 0.35), 0 0 55px rgba(0, 192, 255, 0.25) !important;
   border: 1.5px solid rgba(255, 255, 255, 0.35) !important;
   overflow: hidden;
   z-index: 1;
@@ -850,7 +850,7 @@ a {
 
 .anbu-stats-card.gradient-border-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 24px 60px rgba(6, 43, 91, 0.45), 0 0 55px rgba(243, 106, 33, 0.45), 0 0 75px rgba(0, 192, 255, 0.35) !important;
+  box-shadow: 0 24px 60px rgba(0, 76, 147, 0.45), 0 0 55px rgba(218, 37, 28, 0.45), 0 0 75px rgba(0, 192, 255, 0.35) !important;
 }
 
 .anbu-stats-card.gradient-border-card::before {
@@ -860,9 +860,9 @@ a {
   left: -50%;
   width: 200%;
   height: 200%;
-  background: radial-gradient(circle at 25% 30%, rgba(243, 106, 33, 0.45) 0%, transparent 45%),
+  background: radial-gradient(circle at 25% 30%, rgba(218, 37, 28, 0.45) 0%, transparent 45%),
               radial-gradient(circle at 75% 70%, rgba(0, 192, 255, 0.45) 0%, transparent 45%),
-              radial-gradient(circle at 50% 50%, rgba(168, 85, 247, 0.4) 0%, transparent 50%),
+              radial-gradient(circle at 50% 50%, rgba(0, 146, 63, 0.4) 0%, transparent 50%),
               radial-gradient(circle at 80% 25%, rgba(236, 72, 153, 0.35) 0%, transparent 40%);
   animation: floatingAmbientGlow 10s ease-in-out infinite alternate;
   z-index: 0;
@@ -907,13 +907,13 @@ a {
 
 .anbu-stat-icon {
   font-size: 32px;
-  background: linear-gradient(135deg, #F36A21 0%, #ff9d5c 100%);
+  background: linear-gradient(135deg, #DA251C 0%, #E5453C 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline-block;
   margin-bottom: 8px;
   line-height: 1;
-  filter: drop-shadow(0 4px 10px rgba(243, 106, 33, 0.45));
+  filter: drop-shadow(0 4px 10px rgba(218, 37, 28, 0.45));
   transition: transform 0.3s ease;
 }
 
@@ -932,7 +932,7 @@ a {
 }
 
 .stat-plus {
-  color: #F36A21;
+  color: #DA251C;
   font-weight: 800;
   margin-left: 2px;
 }
@@ -1008,9 +1008,9 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(243, 106, 33, 0.08);
-  color: #F36A21;
-  border: 1px solid rgba(243, 106, 33, 0.25);
+  background: rgba(218, 37, 28, 0.08);
+  color: #DA251C;
+  border: 1px solid rgba(218, 37, 28, 0.25);
   padding: 6px 18px;
   border-radius: 9999px;
   font-family: var(--font-heading);
@@ -1042,8 +1042,8 @@ a {
   background: #FFFFFF;
   border-radius: 20px;
   overflow: hidden;
-  border: 1px solid rgba(6, 43, 91, 0.09);
-  box-shadow: 0 4px 20px -2px rgba(6, 43, 91, 0.05);
+  border: 1px solid rgba(0, 76, 147, 0.09);
+  box-shadow: 0 4px 20px -2px rgba(0, 76, 147, 0.05);
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
   display: flex;
   flex-direction: column;
@@ -1053,15 +1053,15 @@ a {
 
 .anbu-product-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 20px 38px -8px rgba(6, 43, 91, 0.14);
-  border-color: rgba(243, 106, 33, 0.35);
+  box-shadow: 0 20px 38px -8px rgba(0, 76, 147, 0.14);
+  border-color: rgba(218, 37, 28, 0.35);
 }
 
 .anbu-product-img-wrap {
   position: relative;
   height: 210px;
   overflow: hidden;
-  background: #062B5B;
+  background: #004C93;
 }
 
 .anbu-product-img {
@@ -1080,7 +1080,7 @@ a {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(6, 43, 91, 0.25) 0%, transparent 40%, rgba(6, 43, 91, 0.4) 100%);
+  background: linear-gradient(180deg, rgba(0, 76, 147, 0.25) 0%, transparent 40%, rgba(0, 76, 147, 0.4) 100%);
   pointer-events: none;
 }
 
@@ -1090,7 +1090,7 @@ a {
   top: 14px;
   left: 14px;
   z-index: 2;
-  background: rgba(6, 43, 91, 0.88);
+  background: rgba(0, 76, 147, 0.88);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   color: #FFFFFF;
@@ -1110,7 +1110,7 @@ a {
   top: 14px;
   right: 14px;
   z-index: 2;
-  background: rgba(22, 163, 74, 0.92);
+  background: rgba(0, 146, 63, 0.92);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   color: #FFFFFF;
@@ -1144,7 +1144,7 @@ a {
 }
 
 .anbu-product-card:hover .anbu-product-title {
-  color: #F36A21 !important;
+  color: #DA251C !important;
 }
 
 .anbu-product-desc {
@@ -1162,7 +1162,7 @@ a {
   align-items: center !important;
   justify-content: center !important;
   gap: 8px !important;
-  background: linear-gradient(135deg, #F36A21 0%, #E05810 100%) !important;
+  background: linear-gradient(135deg, #DA251C 0%, #B91E17 100%) !important;
   color: #FFFFFF !important;
   font-family: var(--font-heading) !important;
   font-weight: 700 !important;
@@ -1170,14 +1170,14 @@ a {
   padding: 11px 20px !important;
   border-radius: 9999px !important;
   text-decoration: none !important;
-  box-shadow: 0 4px 14px rgba(243, 106, 33, 0.35) !important;
+  box-shadow: 0 4px 14px rgba(218, 37, 28, 0.35) !important;
   transition: all 0.25s ease !important;
   width: 100%;
 }
 
 .anbu-btn-inquire-price:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(243, 106, 33, 0.48) !important;
+  box-shadow: 0 8px 24px rgba(218, 37, 28, 0.48) !important;
   color: #FFFFFF !important;
 }
 
@@ -1208,7 +1208,7 @@ a {
 
 .anbu-btn-tech-spec:hover {
   color: var(--primary-navy) !important;
-  background: rgba(6, 43, 91, 0.05) !important;
+  background: rgba(0, 76, 147, 0.05) !important;
 }
 
 /* Carousel Arrows */
@@ -1217,22 +1217,22 @@ a {
   height: 44px;
   border-radius: 50%;
   background: #FFFFFF;
-  border: 1px solid rgba(6, 43, 91, 0.12);
+  border: 1px solid rgba(0, 76, 147, 0.12);
   color: var(--primary-navy);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-size: 18px;
-  box-shadow: 0 4px 12px rgba(6, 43, 91, 0.06);
+  box-shadow: 0 4px 12px rgba(0, 76, 147, 0.06);
   transition: all 0.25s ease;
   cursor: pointer;
 }
 
 .anbu-carousel-arrow:hover {
-  background: #F36A21;
-  border-color: #F36A21;
+  background: #DA251C;
+  border-color: #DA251C;
   color: #FFFFFF;
-  box-shadow: 0 6px 18px rgba(243, 106, 33, 0.35);
+  box-shadow: 0 6px 18px rgba(218, 37, 28, 0.35);
   transform: scale(1.08);
 }
 
@@ -1263,7 +1263,7 @@ a {
 .anbu-why-feature-item:hover {
   background: #FFFFFF;
   transform: translateY(-4px);
-  border-color: rgba(255, 101, 0, 0.4);
+  border-color: rgba(218, 37, 28, 0.4);
   box-shadow: var(--shadow-md);
 }
 
@@ -1271,7 +1271,7 @@ a {
   width: 44px;
   height: 44px;
   border-radius: 10px;
-  background: rgba(255, 101, 0, 0.1);
+  background: rgba(218, 37, 28, 0.1);
   color: var(--primary-orange);
   display: flex;
   align-items: center;
@@ -1314,7 +1314,7 @@ a {
   position: absolute;
   bottom: 24px;
   left: 24px;
-  background: rgba(6, 43, 91, 0.94);
+  background: rgba(0, 76, 147, 0.94);
   backdrop-filter: blur(10px);
   border: 1px solid rgba(255, 255, 255, 0.2);
   color: #FFFFFF;
@@ -1410,7 +1410,7 @@ a {
   overflow: hidden;
   box-shadow: var(--shadow-md);
   position: relative;
-  background: #020C1B;
+  background: #00315E;
   aspect-ratio: 16 / 11;
   transition: var(--transition);
   cursor: pointer;
@@ -1418,7 +1418,7 @@ a {
 
 .anbu-project-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 16px 32px rgba(6, 43, 91, 0.16);
+  box-shadow: 0 16px 32px rgba(0, 76, 147, 0.16);
 }
 
 .anbu-project-card img {
@@ -1435,7 +1435,7 @@ a {
 .anbu-project-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 35%, rgba(6, 43, 91, 0.88) 100%);
+  background: linear-gradient(180deg, transparent 35%, rgba(0, 76, 147, 0.88) 100%);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -1451,9 +1451,9 @@ a {
   align-self: flex-start;
   margin-bottom: auto;
   padding: 6px 14px;
-  background: rgba(2, 12, 27, 0.75);
+  background: rgba(0, 49, 94, 0.75);
   backdrop-filter: blur(8px);
-  border: 1px solid rgba(255, 101, 0, 0.45);
+  border: 1px solid rgba(218, 37, 28, 0.45);
   border-radius: 9999px;
   color: #FFFFFF;
   font-size: 11.5px;
@@ -1482,7 +1482,7 @@ a {
 
 /* ── Client Reviews / Testimonials (Dark Section matching reference) ── */
 .anbu-reviews-section {
-  background: #020C1B !important;
+  background: #00315E !important;
   color: #FFFFFF;
   padding: 95px 0 100px;
   position: relative;
@@ -1496,7 +1496,7 @@ a {
   left: 20%;
   right: 20%;
   height: 1px;
-  background: radial-gradient(circle, rgba(255, 101, 0, 0.4) 0%, transparent 80%);
+  background: radial-gradient(circle, rgba(218, 37, 28, 0.4) 0%, transparent 80%);
 }
 
 .anbu-reviews-section .anbu-section-title {
@@ -1519,12 +1519,12 @@ a {
 .anbu-review-card:hover {
   background: rgba(255, 255, 255, 0.07);
   transform: translateY(-6px);
-  border-color: rgba(255, 101, 0, 0.5);
+  border-color: rgba(218, 37, 28, 0.5);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
 }
 
 .anbu-review-stars {
-  color: #FFB800;
+  color: #DA251C;
   font-size: 20px;
   margin-bottom: 18px;
   display: flex;
@@ -1593,7 +1593,7 @@ a {
 .anbu-lightbox-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(2, 12, 27, 0.94);
+  background: rgba(0, 49, 94, 0.94);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   z-index: 10050;
@@ -1618,7 +1618,7 @@ a {
   max-height: 90vh;
   display: flex;
   flex-direction: column;
-  background: #020C1B;
+  background: #00315E;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 20px;
   overflow: hidden;
@@ -1663,7 +1663,7 @@ a {
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  background: rgba(2, 12, 27, 0.65);
+  background: rgba(0, 49, 94, 0.65);
   border: 1px solid rgba(255, 255, 255, 0.2);
   color: #FFFFFF;
   font-size: 24px;
@@ -1678,7 +1678,7 @@ a {
 .anbu-lightbox-nav:hover {
   background: var(--primary-orange);
   border-color: var(--primary-orange);
-  box-shadow: 0 4px 16px rgba(255, 101, 0, 0.6);
+  box-shadow: 0 4px 16px rgba(218, 37, 28, 0.6);
   transform: translateY(-50%) scale(1.08);
 }
 
@@ -1695,7 +1695,7 @@ a {
   height: 58vh;
   min-height: 320px;
   max-height: 560px;
-  background: #01060D;
+  background: #002242;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1711,7 +1711,7 @@ a {
 
 .anbu-lightbox-footer {
   padding: 20px 28px;
-  background: #020C1B;
+  background: #00315E;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   display: flex;
   align-items: center;
@@ -1748,8 +1748,8 @@ a {
   color: var(--primary-orange);
   font-size: 13px;
   font-weight: 600;
-  background: rgba(255, 101, 0, 0.12);
-  border: 1px solid rgba(255, 101, 0, 0.3);
+  background: rgba(218, 37, 28, 0.12);
+  border: 1px solid rgba(218, 37, 28, 0.3);
   padding: 6px 14px;
   border-radius: 9999px;
 }
@@ -1838,7 +1838,7 @@ a {
   background: #F8FAFC;
   border: 1px solid #E2E8F0;
   border-radius: 12px;
-  box-shadow: 0 2px 6px rgba(2, 12, 27, 0.03);
+  box-shadow: 0 2px 6px rgba(0, 49, 94, 0.03);
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   cursor: pointer;
   flex-shrink: 0;
@@ -1847,9 +1847,9 @@ a {
 .anbu-partner-card:hover,
 .anbu-partner-item:hover {
   background: #FFFFFF;
-  border-color: rgba(255, 101, 0, 0.45);
+  border-color: rgba(218, 37, 28, 0.45);
   transform: translateY(-3px) scale(1.03);
-  box-shadow: 0 8px 22px rgba(6, 43, 91, 0.08), 0 0 12px rgba(255, 101, 0, 0.12);
+  box-shadow: 0 8px 22px rgba(0, 76, 147, 0.08), 0 0 12px rgba(218, 37, 28, 0.12);
 }
 
 .anbu-partner-card img,
@@ -1921,7 +1921,7 @@ a {
   color: #FFFFFF;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 20px 50px rgba(6, 43, 91, 0.28);
+  box-shadow: 0 20px 50px rgba(0, 76, 147, 0.28);
 }
 
 .anbu-cta-card::before {
@@ -1931,7 +1931,7 @@ a {
   right: -20%;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(255, 101, 0, 0.25) 0%, transparent 65%);
+  background: radial-gradient(circle, rgba(218, 37, 28, 0.25) 0%, transparent 65%);
   pointer-events: none;
 }
 
@@ -1939,8 +1939,8 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: rgba(255, 101, 0, 0.2);
-  color: #FFA56E;
+  background: rgba(218, 37, 28, 0.2);
+  color: #E5453C;
   font-family: var(--font-heading);
   font-size: 11.5px;
   font-weight: 800;
@@ -1980,7 +1980,7 @@ a {
   font-size: 16px;
   padding: 15px 36px;
   border-radius: var(--radius-full);
-  box-shadow: 0 10px 28px rgba(255, 101, 0, 0.45);
+  box-shadow: 0 10px 28px rgba(218, 37, 28, 0.45);
   border: none;
   transition: var(--transition);
   margin-bottom: 12px;
@@ -1989,7 +1989,7 @@ a {
 .anbu-btn-cta:hover {
   background: var(--primary-orange-dark) !important;
   transform: translateY(-3px);
-  box-shadow: 0 14px 36px rgba(255, 101, 0, 0.6);
+  box-shadow: 0 14px 36px rgba(218, 37, 28, 0.6);
   color: #FFFFFF !important;
 }
 
@@ -2010,7 +2010,7 @@ a {
 
 /* ── Unified 5-Column Footer ── */
 .anbu-footer {
-  background: #020914 !important;
+  background: #002242 !important;
   color: #94A3B8;
   padding: 75px 0 0;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
@@ -2132,7 +2132,7 @@ a {
 }
 
 .anbu-footer-review-stars {
-  color: #FFB800;
+  color: #DA251C;
   font-size: 16px;
   margin-bottom: 4px;
 }
@@ -2173,13 +2173,13 @@ a {
 .anbu-btn-google-review:hover {
   background: var(--primary-orange-dark);
   color: #FFFFFF !important;
-  box-shadow: 0 4px 16px rgba(255, 101, 0, 0.35);
+  box-shadow: 0 4px 16px rgba(218, 37, 28, 0.35);
   transform: translateY(-2px);
 }
 
 /* Copyright Bottom Bar */
 .anbu-copyright-bar {
-  background: #01060D;
+  background: #002242;
   border-top: 1px solid rgba(255, 255, 255, 0.06);
   padding: 18px 0;
   font-size: 13px;
@@ -2203,20 +2203,20 @@ a {
   width: 56px;
   height: 56px;
   border-radius: var(--radius-full);
-  background: #25D366;
+  background: #00923F;
   color: #FFFFFF !important;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 32px;
-  box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+  box-shadow: 0 10px 30px rgba(0, 146, 63, 0.4);
   z-index: 9999;
   transition: var(--transition);
 }
 
 .anbu-floating-whatsapp:hover {
   transform: scale(1.1) translateY(-3px);
-  box-shadow: 0 14px 38px rgba(37, 211, 102, 0.55);
+  box-shadow: 0 14px 38px rgba(0, 146, 63, 0.55);
   color: #FFFFFF !important;
 }
 
@@ -2233,7 +2233,7 @@ a {
   align-items: center;
   justify-content: center;
   font-size: 20px;
-  box-shadow: 0 6px 20px rgba(6, 43, 91, 0.25);
+  box-shadow: 0 6px 20px rgba(0, 76, 147, 0.25);
   z-index: 9998;
   transition: var(--transition);
 }
@@ -2248,7 +2248,7 @@ a {
 .anbu-modal-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(2, 13, 29, 0.75);
+  background: rgba(0, 49, 94, 0.75);
   backdrop-filter: blur(6px);
   z-index: 100000;
   display: none;
@@ -2342,17 +2342,17 @@ a {
   }
   .anbu-hero-slide-1 {
     background-image: 
-      linear-gradient(180deg, rgba(2, 12, 27, 0.95) 0%, rgba(2, 12, 27, 0.88) 55%, rgba(2, 12, 27, 0.78) 100%),
+      linear-gradient(180deg, rgba(0, 49, 94, 0.95) 0%, rgba(0, 49, 94, 0.88) 55%, rgba(0, 49, 94, 0.78) 100%),
       url('../img/slider/anbu-hero-industrial-banner.jpg');
   }
   .anbu-hero-slide-2 {
     background-image: 
-      linear-gradient(180deg, rgba(2, 12, 27, 0.95) 0%, rgba(2, 12, 27, 0.88) 55%, rgba(2, 12, 27, 0.78) 100%),
+      linear-gradient(180deg, rgba(0, 49, 94, 0.95) 0%, rgba(0, 49, 94, 0.88) 55%, rgba(0, 49, 94, 0.78) 100%),
       url('../img/slider/anbu-hero-gi-pipes.jpg');
   }
   .anbu-hero-slide-3 {
     background-image: 
-      linear-gradient(180deg, rgba(2, 12, 27, 0.95) 0%, rgba(2, 12, 27, 0.88) 55%, rgba(2, 12, 27, 0.78) 100%),
+      linear-gradient(180deg, rgba(0, 49, 94, 0.95) 0%, rgba(0, 49, 94, 0.88) 55%, rgba(0, 49, 94, 0.78) 100%),
       url('../img/slider/anbu-hero-puf-panels.jpg');
   }
   .anbu-hero-arrow {
@@ -2483,7 +2483,7 @@ a {
   transform: translateX(-50%);
   width: min(1000px, 100vw);
   height: 100%;
-  background: radial-gradient(circle at 50% 20%, rgba(243, 106, 33, 0.08) 0%, rgba(6, 43, 91, 0.03) 50%, transparent 80%);
+  background: radial-gradient(circle at 50% 20%, rgba(218, 37, 28, 0.08) 0%, rgba(0, 76, 147, 0.03) 50%, transparent 80%);
   pointer-events: none;
   z-index: 0;
 }
@@ -2505,7 +2505,7 @@ a {
   padding: 6px 16px;
   border-radius: 9999px;
   border: 1px solid #E2E8F0;
-  box-shadow: 0 2px 8px rgba(6, 43, 91, 0.04);
+  box-shadow: 0 2px 8px rgba(0, 76, 147, 0.04);
 }
 
 .anbu-breadcrumb a {
@@ -2555,13 +2555,13 @@ a {
   font-size: 12.5px;
   font-weight: 600;
   color: var(--primary-navy);
-  box-shadow: 0 2px 10px rgba(6, 43, 91, 0.04);
+  box-shadow: 0 2px 10px rgba(0, 76, 147, 0.04);
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .anbu-header-stat-pill:hover {
   transform: translateY(-2px);
-  border-color: rgba(243, 106, 33, 0.4);
+  border-color: rgba(218, 37, 28, 0.4);
 }
 
 .anbu-header-stat-pill i {
@@ -2600,28 +2600,28 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  box-shadow: 0 2px 6px rgba(6, 43, 91, 0.03);
+  box-shadow: 0 2px 6px rgba(0, 76, 147, 0.03);
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   user-select: none;
 }
 
 .anbu-gallery-filter-btn:hover {
-  border-color: rgba(243, 106, 33, 0.45);
+  border-color: rgba(218, 37, 28, 0.45);
   color: var(--primary-orange);
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(6, 43, 91, 0.08);
+  box-shadow: 0 6px 18px rgba(0, 76, 147, 0.08);
 }
 
 .anbu-gallery-filter-btn.active {
-  background: linear-gradient(135deg, #FF6500 0%, #F36A21 100%) !important;
-  border-color: #F36A21 !important;
+  background: linear-gradient(135deg, #DA251C 0%, #DA251C 100%) !important;
+  border-color: #DA251C !important;
   color: #FFFFFF !important;
-  box-shadow: 0 6px 20px rgba(243, 106, 33, 0.35) !important;
+  box-shadow: 0 6px 20px rgba(218, 37, 28, 0.35) !important;
 }
 
 .anbu-gallery-filter-btn .filter-count {
   font-size: 11.5px;
-  background: rgba(6, 43, 91, 0.06);
+  background: rgba(0, 76, 147, 0.06);
   color: #475569;
   padding: 2px 8px;
   border-radius: 9999px;
@@ -2676,7 +2676,7 @@ a {
   background: #FFFFFF;
   border-radius: 20px;
   border: 1px solid #E2E8F0;
-  box-shadow: 0 10px 30px rgba(6, 43, 91, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 76, 147, 0.05);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -2685,8 +2685,8 @@ a {
 
 .anbu-gallery-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 20px 42px rgba(6, 43, 91, 0.12);
-  border-color: rgba(243, 106, 33, 0.4);
+  box-shadow: 0 20px 42px rgba(0, 76, 147, 0.12);
+  border-color: rgba(218, 37, 28, 0.4);
 }
 
 /* Photo area: 100% clean, unobstructed */
@@ -2719,7 +2719,7 @@ a {
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   color: var(--primary-navy);
-  border: 1px solid rgba(6, 43, 91, 0.1);
+  border: 1px solid rgba(0, 76, 147, 0.1);
   border-radius: 9999px;
   font-size: 11px;
   font-weight: 700;
@@ -2727,7 +2727,7 @@ a {
   text-transform: uppercase;
   padding: 4px 12px;
   z-index: 2;
-  box-shadow: 0 2px 8px rgba(6, 43, 91, 0.08);
+  box-shadow: 0 2px 8px rgba(0, 76, 147, 0.08);
 }
 
 /* Quick Zoom trigger on top-right of image */
@@ -2741,7 +2741,7 @@ a {
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border: 1px solid rgba(6, 43, 91, 0.1);
+  border: 1px solid rgba(0, 76, 147, 0.1);
   color: var(--primary-orange);
   display: flex;
   align-items: center;
@@ -2752,7 +2752,7 @@ a {
   transition: all 0.25s ease;
   z-index: 2;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(6, 43, 91, 0.1);
+  box-shadow: 0 4px 12px rgba(0, 76, 147, 0.1);
 }
 
 .anbu-gallery-card:hover .anbu-gallery-zoom-trigger {
@@ -2823,7 +2823,7 @@ a {
   padding: 13px 32px;
   border-radius: 9999px;
   border: 1px solid rgba(255, 255, 255, 0.15);
-  box-shadow: 0 4px 18px rgba(6, 43, 91, 0.2);
+  box-shadow: 0 4px 18px rgba(0, 76, 147, 0.2);
   cursor: pointer;
   transition: all 0.25s ease;
 }
@@ -2832,14 +2832,14 @@ a {
   background: var(--primary-orange);
   border-color: var(--primary-orange);
   transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(255, 101, 0, 0.4);
+  box-shadow: 0 8px 25px rgba(218, 37, 28, 0.4);
 }
 
 /* ==========================================================================
    UNIFIED RESPONSIVE FOOTER WITH DIVISION SITE LOGO (2026 BRAND STANDARD)
    ========================================================================== */
 .anbu-unified-footer {
-  background-color: #062B5B !important;
+  background-color: #004C93 !important;
   color: rgba(255, 255, 255, 0.7) !important;
   padding: 64px 0 48px !important;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -2951,7 +2951,7 @@ a {
   bottom: 0 !important;
   width: 32px !important;
   height: 2.5px !important;
-  background: #F36A21 !important;
+  background: #DA251C !important;
   border-radius: 2px !important;
 }
 
@@ -3009,8 +3009,8 @@ a {
 }
 
 .anbu-footer-social-link:hover {
-  background: #F36A21 !important;
-  border-color: #F36A21 !important;
+  background: #DA251C !important;
+  border-color: #DA251C !important;
   color: #FFFFFF !important;
   transform: translateY(-2px);
 }
@@ -3036,7 +3036,7 @@ a {
 
 .anbu-footer-link::before {
   content: "\203A";
-  color: #F36A21;
+  color: #DA251C;
   font-weight: 800;
   font-size: 1.15rem;
   line-height: 1;
@@ -3077,7 +3077,7 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #F36A21 !important;
+  background: #DA251C !important;
   color: #FFFFFF !important;
   font-family: 'Plus Jakarta Sans', sans-serif !important;
   font-weight: 600 !important;
@@ -3087,20 +3087,20 @@ a {
   border: none !important;
   cursor: pointer;
   text-decoration: none !important;
-  box-shadow: 0 4px 14px rgba(243, 106, 33, 0.3);
+  box-shadow: 0 4px 14px rgba(218, 37, 28, 0.3);
   transition: all 0.25s ease !important;
 }
 
 .anbu-footer-review-cta:hover {
-  background: #e05912 !important;
+  background: #B91E17 !important;
   color: #FFFFFF !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(243, 106, 33, 0.45);
+  box-shadow: 0 6px 18px rgba(218, 37, 28, 0.45);
 }
 
 /* Copyright Bar */
 .anbu-unified-copyright {
-  background-color: #062B5B !important;
+  background-color: #004C93 !important;
   border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
   color: rgba(255, 255, 255, 0.5) !important;
   font-size: 0.825rem !important;
@@ -3122,7 +3122,7 @@ a {
 }
 
 .anbu-copyright-highlight {
-  color: #F36A21 !important;
+  color: #DA251C !important;
   font-weight: 600 !important;
   text-decoration: none !important;
 }
@@ -3388,8 +3388,8 @@ html, body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: rgba(255, 101, 0, 0.08);
-  border: 1px solid rgba(255, 101, 0, 0.22);
+  background: rgba(218, 37, 28, 0.08);
+  border: 1px solid rgba(218, 37, 28, 0.22);
   color: var(--primary-orange);
   font-family: var(--font-heading);
   font-size: 0.781rem;
@@ -3407,14 +3407,14 @@ html, body {
   border-radius: 50%;
   background: var(--primary-orange);
   display: inline-block;
-  box-shadow: 0 0 0 0 rgba(255, 101, 0, 0.6);
+  box-shadow: 0 0 0 0 rgba(218, 37, 28, 0.6);
   animation: steelPulseDot 2s infinite ease-in-out;
 }
 
 @keyframes steelPulseDot {
-  0% { box-shadow: 0 0 0 0 rgba(255, 101, 0, 0.6); }
-  70% { box-shadow: 0 0 0 7px rgba(255, 101, 0, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(255, 101, 0, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(218, 37, 28, 0.6); }
+  70% { box-shadow: 0 0 0 7px rgba(218, 37, 28, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(218, 37, 28, 0); }
 }
 
 /* Clean, Minimalist Typography matching anbu-paint Reference */
@@ -3430,7 +3430,7 @@ html, body {
   font-size: clamp(34px, 3.6vw, 48px);
   line-height: 1.15;
   font-weight: 700;
-  color: #0F1E36;
+  color: #00315E;
   letter-spacing: -0.025em;
   white-space: nowrap;
 }
@@ -3488,7 +3488,7 @@ html, body {
   font-size: 14.5px;
   padding: 13px 30px;
   border-radius: var(--radius-full);
-  box-shadow: 0 8px 22px rgba(255, 101, 0, 0.35);
+  box-shadow: 0 8px 22px rgba(218, 37, 28, 0.35);
   border: none;
   text-decoration: none !important;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
@@ -3497,7 +3497,7 @@ html, body {
 .anbu-steel-hero-wrapper .btn-hero-clean:hover {
   background: var(--primary-orange-dark);
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(255, 101, 0, 0.45);
+  box-shadow: 0 12px 30px rgba(218, 37, 28, 0.45);
   color: #FFFFFF !important;
 }
 
@@ -3516,19 +3516,19 @@ html, body {
   gap: 8px;
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(8px);
-  color: #0F1E36 !important;
+  color: #00315E !important;
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 14.5px;
   padding: 12px 26px;
   border-radius: var(--radius-full);
-  border: 1.5px solid #0F1E36;
+  border: 1.5px solid #00315E;
   text-decoration: none !important;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .anbu-steel-hero-wrapper .btn-hero-clean-outline:hover {
-  background: #0F1E36;
+  background: #00315E;
   color: #FFFFFF !important;
   transform: translateY(-2px);
   box-shadow: 0 8px 20px rgba(15, 30, 54, 0.2);
@@ -3597,7 +3597,7 @@ html, body {
 }
 
 /* Full-bleed hero finish */
-.anbu-steel-hero-wrapper { width: 100%; margin: 0; background: #d8cdbd; }
+.anbu-steel-hero-wrapper { width: 100%; margin: 0; background: #CBD5E1; }
 .anbu-steel-hero-wrapper .carousel-inner,
 .anbu-steel-hero-wrapper .carousel-item { width: 100%; }
 .anbu-steel-hero-wrapper .hero-slide-bg { inset: 0; background-size: cover; background-position: center center; }
@@ -3662,7 +3662,7 @@ html, body {
     padding: 18px 16px 38px !important;
     z-index: 6;
     max-width: 100% !important;
-    box-shadow: 0 -8px 24px rgba(6, 43, 91, 0.08);
+    box-shadow: 0 -8px 24px rgba(0, 76, 147, 0.08);
   }
   .anbu-steel-hero-wrapper .hero-slide-container > .row {
     margin-left: 0 !important;
@@ -3763,5 +3763,136 @@ html, body {
   .anbu-about-section,
   .anbu-why-us-section {
     overflow-x: hidden !important;
+  }
+}
+
+
+/* ==========================================================================
+   UNIFIED 2026 WHATSAPP FAB — RIGHT BOTTOM WITH BLINK & RADAR PULSE
+   Consistent across Main Site, Paints, Sheets & Pipes, Steel & Cement
+   Uses exact Anbu Logo Green (#00923F / #007532) + White (#FFFFFF)
+   ========================================================================== */
+@keyframes anbuWaFab2026 {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 10px 26px rgba(0, 146, 63, 0.42), 0 0 0 0 rgba(0, 146, 63, 0.68);
+    filter: brightness(1);
+  }
+  35% {
+    transform: scale(1.07);
+    box-shadow: 0 14px 32px rgba(0, 146, 63, 0.56), 0 0 0 12px rgba(0, 146, 63, 0.22);
+    filter: brightness(1.18);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 10px 26px rgba(0, 146, 63, 0.42), 0 0 0 20px rgba(0, 146, 63, 0);
+    filter: brightness(1);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 10px 26px rgba(0, 146, 63, 0.42), 0 0 0 0 rgba(0, 146, 63, 0);
+    filter: brightness(1);
+  }
+}
+
+.floating-whatsapp,
+.btn-floating-whatsapp,
+.anbu-floating-whatsapp {
+  position: fixed !important;
+  bottom: 24px !important;
+  right: 24px !important;
+  left: auto !important;
+  top: auto !important;
+  width: 58px !important;
+  height: 58px !important;
+  min-width: 58px !important;
+  min-height: 58px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(145deg, #00923F 0%, #007532 100%) !important;
+  color: #FFFFFF !important;
+  border: 2px solid rgba(255, 255, 255, 0.35) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 29px !important;
+  line-height: 1 !important;
+  text-decoration: none !important;
+  z-index: 9999 !important;
+  pointer-events: auto !important;
+  cursor: pointer !important;
+  box-shadow: 0 10px 26px rgba(0, 146, 63, 0.42) !important;
+  animation: anbuWaFab2026 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite !important;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, filter 0.25s ease !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.floating-whatsapp:hover,
+.btn-floating-whatsapp:hover,
+.anbu-floating-whatsapp:hover {
+  animation: none !important;
+  transform: translateY(-4px) scale(1.12) !important;
+  box-shadow: 0 16px 36px rgba(0, 146, 63, 0.60), 0 0 0 6px rgba(0, 146, 63, 0.20) !important;
+  filter: brightness(1.10) !important;
+  color: #FFFFFF !important;
+}
+
+.floating-whatsapp:focus-visible,
+.btn-floating-whatsapp:focus-visible,
+.anbu-floating-whatsapp:focus-visible {
+  outline: 3px solid rgba(0, 146, 63, 0.55) !important;
+  outline-offset: 4px !important;
+}
+
+.floating-whatsapp i,
+.btn-floating-whatsapp i,
+.anbu-floating-whatsapp i {
+  font-size: 29px !important;
+  line-height: 1 !important;
+  color: #FFFFFF !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Keep Back-to-Top neatly positioned above WhatsApp FAB on right bottom */
+.btn-floating-top,
+.anbu-back-to-top {
+  position: fixed !important;
+  bottom: 94px !important;
+  right: 31px !important;
+  left: auto !important;
+  z-index: 9998 !important;
+}
+
+@media (max-width: 575.98px) {
+  .floating-whatsapp,
+  .btn-floating-whatsapp,
+  .anbu-floating-whatsapp {
+    bottom: 18px !important;
+    right: 16px !important;
+    width: 52px !important;
+    height: 52px !important;
+    min-width: 52px !important;
+    min-height: 52px !important;
+    font-size: 26px !important;
+  }
+  .floating-whatsapp i,
+  .btn-floating-whatsapp i,
+  .anbu-floating-whatsapp i {
+    font-size: 26px !important;
+  }
+  .btn-floating-top,
+  .anbu-back-to-top {
+    bottom: 80px !important;
+    right: 20px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-whatsapp,
+  .btn-floating-whatsapp,
+  .anbu-floating-whatsapp {
+    animation: none !important;
   }
 }

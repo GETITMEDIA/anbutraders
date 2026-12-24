@@ -37,12 +37,12 @@
            NAVY BLUE, WHITE, AND ENERGETIC ORANGE PALETTE
            ============================================================== */
         :root {
-            --berger-navy-dark: #041731;
-            --berger-navy-primary: #071E3D;
-            --berger-navy-card: #0B254A;
-            --berger-orange: #FF5722;
-            --berger-orange-hover: #E64A19;
-            --berger-orange-light: #FFF0EB;
+            --berger-navy-dark: #00315E;
+            --berger-navy-primary: #004C93;
+            --berger-navy-card: #004C93;
+            --berger-orange: #DA251C;
+            --berger-orange-hover: #DA251C;
+            --berger-orange-light: #FDF2F2;
             --berger-slate-bg: #F8FAFC;
             --berger-card-border: #E2E8F0;
             --berger-text-main: #0F172A;
@@ -62,7 +62,7 @@
 
         /* 1. TOPBAR STYLING */
         .anbu-topbar {
-            background-color: #051329;
+            background-color: #00315E;
             padding: 8px 0;
             font-size: 13px;
             color: #94A3B8;
@@ -134,8 +134,8 @@
             height: clamp(560px, 72vh, 660px);
             background:
                 radial-gradient(1100px 750px at 80% 20%, rgba(210, 235, 255, 0.20) 0%, rgba(30, 80, 160, 0.26) 35%, transparent 72%),
-                radial-gradient(900px 500px at 65% 95%, rgba(14, 165, 233, 0.12) 0%, transparent 60%),
-                linear-gradient(180deg, #020409 0%, #050e1f 52%, #010307 100%);
+                radial-gradient(900px 500px at 65% 95%, rgba(0, 92, 161, 0.12) 0%, transparent 60%),
+                linear-gradient(180deg, #002242 0%, #00315E 52%, #002242 100%);
             display: flex;
             align-items: center;
             overflow: hidden;
@@ -178,7 +178,7 @@
             left: 0;
             right: 0;
             height: 230px;
-            background: linear-gradient(180deg, transparent 0%, rgba(3, 8, 20, 0.65) 30%, rgba(2, 5, 14, 0.96) 80%, #010307 100%);
+            background: linear-gradient(180deg, transparent 0%, rgba(3, 8, 20, 0.65) 30%, rgba(2, 5, 14, 0.96) 80%, #002242 100%);
             z-index: 3;
             pointer-events: none;
         }
@@ -191,7 +191,7 @@
             transform: translateX(-50%);
             width: 540px;
             height: 120px;
-            background: radial-gradient(ellipse at center, rgba(220, 240, 255, 0.42) 0%, rgba(96, 165, 250, 0.22) 35%, rgba(14, 165, 233, 0.08) 60%, transparent 75%);
+            background: radial-gradient(ellipse at center, rgba(220, 240, 255, 0.42) 0%, rgba(96, 165, 250, 0.22) 35%, rgba(0, 92, 161, 0.08) 60%, transparent 75%);
             border-radius: 50%;
             filter: blur(14px);
             z-index: 3;
@@ -228,7 +228,7 @@
         .berger-minimal-heading-bar {
             width: 56px;
             height: 4px;
-            background: linear-gradient(90deg, #FF5722 0%, #FF8A65 100%);
+            background: linear-gradient(90deg, #DA251C 0%, #E5453C 100%);
             border-radius: 2px;
             margin-top: 14px;
             margin-bottom: 22px;
@@ -478,14 +478,14 @@
         /* Modern 2x2 Feature Cards with Circular Icon Badges matching reference */
         .berger-about-card {
             background: #F8FAFC;
-            border: 1px solid #E8EEF5;
+            border: 1px solid #EEF5FC;
             border-radius: 14px;
             padding: 12px 16px;
             display: flex;
             align-items: center;
             gap: 14px;
             transition: all 0.25s ease;
-            box-shadow: 0 2px 8px rgba(7, 30, 61, 0.02);
+            box-shadow: 0 2px 8px rgba(0, 76, 147, 0.02);
             height: 100%;
         }
 
@@ -493,7 +493,7 @@
             background: #FFFFFF;
             transform: translateY(-2px);
             border-color: #CBD5E1;
-            box-shadow: 0 10px 24px rgba(7, 30, 61, 0.08);
+            box-shadow: 0 10px 24px rgba(0, 76, 147, 0.08);
         }
 
         .berger-about-card-badge {
@@ -509,22 +509,22 @@
 
         .badge-eco {
             background: #E8F8F0;
-            color: #10B981;
+            color: #00923F;
         }
 
         .badge-odour {
-            background: #E0F2FE;
-            color: #0284C7;
+            background: #EEF5FC;
+            color: #004C93;
         }
 
         .badge-service {
-            background: #FFF1EB;
-            color: #FF5722;
+            background: #FDF2F2;
+            color: #DA251C;
         }
 
         .badge-weather {
-            background: #EFF6FF;
-            color: #2563EB;
+            background: #EEF5FC;
+            color: #004C93;
         }
 
         .berger-about-card-title {
@@ -577,15 +577,15 @@
             z-index: 2;
             border-radius: 110px 36px 36px 65px / 135px 36px 36px 75px;
             overflow: hidden;
-            box-shadow: 0 24px 52px rgba(7, 30, 61, 0.12), 0 4px 16px rgba(7, 30, 61, 0.05);
-            border: 1px solid rgba(7, 30, 61, 0.05);
+            box-shadow: 0 24px 52px rgba(0, 76, 147, 0.12), 0 4px 16px rgba(0, 76, 147, 0.05);
+            border: 1px solid rgba(0, 76, 147, 0.05);
             transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
-            background: #FFFBEB;
+            background: #FDF2F2;
         }
 
         .berger-about-img-box:hover {
             transform: translateY(-4px);
-            box-shadow: 0 30px 60px rgba(7, 30, 61, 0.16);
+            box-shadow: 0 30px 60px rgba(0, 76, 147, 0.16);
         }
 
         .berger-about-img-box img {
@@ -605,10 +605,10 @@
 
         .berger-range-card {
             background: radial-gradient(ellipse 950px 600px at 78% 25%, #DCEDF9 0%, #EDF6FC 38%, #FBFDFF 68%, #FFFFFF 100%);
-            border: 1px solid rgba(7, 30, 61, 0.08);
+            border: 1px solid rgba(0, 76, 147, 0.08);
             border-radius: 36px;
             padding: clamp(32px, 4.5vw, 52px) clamp(24px, 4vw, 50px) 38px;
-            box-shadow: 0 20px 50px rgba(7, 30, 61, 0.06);
+            box-shadow: 0 20px 50px rgba(0, 76, 147, 0.06);
             position: relative;
             overflow: hidden;
             opacity: 1;
@@ -616,7 +616,7 @@
         }
 
         .berger-range-card:hover {
-            box-shadow: 0 28px 65px rgba(7, 30, 61, 0.1);
+            box-shadow: 0 28px 65px rgba(0, 76, 147, 0.1);
             border-color: #CBD5E1;
         }
 
@@ -660,7 +660,7 @@
         }
 
         .text-defense-blue {
-            color: #0284C7;
+            color: #004C93;
         }
 
         .text-luxury-orange {
@@ -720,7 +720,7 @@
         .berger-range-podium-glow {
             position: absolute;
             inset: -20px;
-            background: radial-gradient(circle at 65% 50%, rgba(14, 165, 233, 0.12) 0%, rgba(255, 87, 34, 0.05) 50%, transparent 72%);
+            background: radial-gradient(circle at 65% 50%, rgba(0, 92, 161, 0.12) 0%, rgba(255, 87, 34, 0.05) 50%, transparent 72%);
             filter: blur(28px);
             pointer-events: none;
             z-index: 0;
@@ -734,19 +734,19 @@
             height: auto;
             display: block;
             object-fit: contain;
-            filter: drop-shadow(0 14px 34px rgba(7, 30, 61, 0.08));
+            filter: drop-shadow(0 14px 34px rgba(0, 76, 147, 0.08));
             transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), filter 0.4s ease;
             cursor: pointer;
         }
 
         .berger-range-visual-wrap:hover .berger-range-podium-img {
             transform: translateY(-6px) scale(1.02);
-            filter: drop-shadow(0 22px 46px rgba(7, 30, 61, 0.14));
+            filter: drop-shadow(0 22px 46px rgba(0, 76, 147, 0.14));
         }
 
         /* Bottom Row: 3 Product Benefits Below Showcase matching reference */
         .berger-range-benefits-row {
-            border-top: 1px solid rgba(7, 30, 61, 0.08);
+            border-top: 1px solid rgba(0, 76, 147, 0.08);
             margin-top: 40px;
             padding-top: 32px;
             display: grid;
@@ -789,17 +789,17 @@
         }
 
         .badge-peach-benefit {
-            background: #FFF1EB;
-            color: #EA580C;
+            background: #FDF2F2;
+            color: #DA251C;
         }
 
         .badge-sky-benefit {
-            background: #E0F2FE;
-            color: #0284C7;
+            background: #EEF5FC;
+            color: #004C93;
         }
 
         .badge-orange-benefit {
-            background: #FFF1EB;
+            background: #FDF2F2;
             color: var(--berger-orange);
         }
 
@@ -874,7 +874,7 @@
             background: #FFFFFF;
             border-color: rgba(255, 87, 34, 0.4);
             transform: translateX(4px);
-            box-shadow: 0 6px 18px rgba(7, 30, 61, 0.06);
+            box-shadow: 0 6px 18px rgba(0, 76, 147, 0.06);
         }
 
         .berger-app-nav-item.active {
@@ -957,7 +957,7 @@
             background: #FFFFFF;
             border: 1.5px solid #E2E8F0;
             border-radius: 50px;
-            box-shadow: 0 4px 18px rgba(7, 30, 61, 0.05);
+            box-shadow: 0 4px 18px rgba(0, 76, 147, 0.05);
             margin-top: 14px;
             flex-wrap: wrap;
         }
@@ -966,7 +966,7 @@
             display: inline-flex;
             align-items: center;
             gap: 9px;
-            background: linear-gradient(135deg, #25D366 0%, #1EBE5D 100%);
+            background: linear-gradient(135deg, #00923F 0%, #007532 100%);
             color: #FFFFFF !important;
             font-family: 'Plus Jakarta Sans', sans-serif;
             font-size: 13.5px;
@@ -974,14 +974,14 @@
             padding: 9px 18px;
             border-radius: 50px;
             text-decoration: none !important;
-            box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+            box-shadow: 0 4px 14px rgba(0, 146, 63, 0.35);
             transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
 
         .berger-app-whatsapp-btn:hover {
-            background: linear-gradient(135deg, #1EBE5D 0%, #16A34A 100%);
+            background: linear-gradient(135deg, #007532 0%, #00923F 100%);
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+            box-shadow: 0 6px 20px rgba(0, 146, 63, 0.45);
             color: #FFFFFF !important;
         }
 
@@ -1061,13 +1061,13 @@
             -webkit-tap-highlight-color: transparent;
             /* Theme Variables for Berger Paints */
             --swap-tile: #FFFFFF;
-            --swap-tile-edge: rgba(7, 30, 61, 0.08);
+            --swap-tile-edge: rgba(0, 76, 147, 0.08);
             --swap-tile-highlight: rgba(255, 255, 255, 1);
-            --swap-shadow: 0 28px 56px -16px rgba(7, 30, 61, 0.25), 0 12px 24px -10px rgba(7, 30, 61, 0.14);
-            --swap-media-edge: rgba(7, 30, 61, 0.06);
-            --swap-ink: #071E3D;
+            --swap-shadow: 0 28px 56px -16px rgba(0, 76, 147, 0.25), 0 12px 24px -10px rgba(0, 76, 147, 0.14);
+            --swap-media-edge: rgba(0, 76, 147, 0.06);
+            --swap-ink: #004C93;
             --swap-badge: rgba(255, 87, 34, 0.12);
-            --swap-shade: #071E3D;
+            --swap-shade: #004C93;
             --swap-radius: 20px;
         }
 
@@ -1209,8 +1209,8 @@
             font-weight: 700;
             padding: 3px 9px;
             border-radius: 20px;
-            background: rgba(7, 30, 61, 0.05);
-            color: #071E3D;
+            background: rgba(0, 76, 147, 0.05);
+            color: #004C93;
             letter-spacing: 0.3px;
         }
 
@@ -1249,7 +1249,7 @@
             position: absolute;
             bottom: 12px;
             right: 12px;
-            background: rgba(7, 30, 61, 0.85);
+            background: rgba(0, 76, 147, 0.85);
             backdrop-filter: blur(6px);
             color: #FFFFFF;
             font-size: 11px;
@@ -1272,8 +1272,8 @@
         .berger-benefits-img-box {
             border-radius: 20px;
             overflow: hidden;
-            box-shadow: 0 16px 40px rgba(7, 30, 61, 0.08);
-            border: 1px solid rgba(7, 30, 61, 0.06);
+            box-shadow: 0 16px 40px rgba(0, 76, 147, 0.08);
+            border: 1px solid rgba(0, 76, 147, 0.06);
             height: 100%;
         }
 
@@ -1343,13 +1343,13 @@
             justify-content: space-between;
             height: 100%;
             transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
-            box-shadow: 0 4px 18px rgba(7, 30, 61, 0.04);
+            box-shadow: 0 4px 18px rgba(0, 76, 147, 0.04);
         }
 
         .berger-product-card:hover {
             transform: translateY(-8px);
             border-color: var(--berger-orange);
-            box-shadow: 0 16px 36px rgba(7, 30, 61, 0.12);
+            box-shadow: 0 16px 36px rgba(0, 76, 147, 0.12);
         }
 
         .berger-product-img-box {
@@ -1446,11 +1446,11 @@
 
         /* 10. CALL TO ACTION CARD (NAVY & ORANGE - MATCHING JSW) */
         .berger-cta-card-modern {
-            background: linear-gradient(135deg, #071E3D 0%, #0B254A 100%);
+            background: linear-gradient(135deg, #004C93 0%, #004C93 100%);
             border-radius: 22px;
             padding: clamp(36px, 5vw, 48px);
             color: #FFFFFF;
-            box-shadow: 0 18px 45px rgba(7, 30, 61, 0.22);
+            box-shadow: 0 18px 45px rgba(0, 76, 147, 0.22);
             margin: 0 0 70px;
         }
 
@@ -1517,7 +1517,7 @@
 
         /* 11. FOOTER STYLING (MATCHING JSW PAINTS) */
         .anbu-footer {
-            background-color: #051329;
+            background-color: #00315E;
             color: #CBD5E1;
             padding: 60px 0 0;
         }
@@ -1593,19 +1593,19 @@
             width: 52px;
             height: 52px;
             border-radius: 50%;
-            background: #25D366;
+            background: #00923F;
             color: #FFFFFF;
             display: flex;
             align-items: center;
             justify-content: center;
             font-size: 26px;
-            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+            box-shadow: 0 6px 20px rgba(0, 146, 63, 0.45);
             text-decoration: none;
             transition: all 0.3s ease;
         }
 
         .btn-floating-whatsapp:hover {
-            background: #20BA5A;
+            background: #007532;
             color: #FFFFFF;
             transform: scale(1.1);
         }
@@ -1620,7 +1620,7 @@
             align-items: center;
             justify-content: center;
             font-size: 16px;
-            box-shadow: 0 4px 16px rgba(7, 30, 61, 0.25);
+            box-shadow: 0 4px 16px rgba(0, 76, 147, 0.25);
             text-decoration: none;
             transition: all 0.3s ease;
         }
@@ -1634,7 +1634,7 @@
         /* MODAL STYLES */
         .modal-blur-backdrop {
             backdrop-filter: blur(8px);
-            background-color: rgba(2, 12, 27, 0.7);
+            background-color: rgba(0, 49, 94, 0.7);
         }
 
         .calc-result-pill {
@@ -2647,9 +2647,9 @@
                     glCanvas: '#navVenomGlCanvas',
                     handCanvas: '#navVenomHandCanvas',
                     label: 'Get a Quote <i class="fa fa-arrow-right ms-1"></i>',
-                    gooColor: '#EA580C',
+                    gooColor: '#DA251C',
                     textColor: '#FFFFFF',
-                    shine: '#FFF5EB',
+                    shine: '#FDF2F2',
                     size: 42,
                     cursor: 'native',
                     autoplay: false,
@@ -2707,7 +2707,7 @@
                             glCanvas: cfg.gl,
                             handCanvas: cfg.hand,
                             label: cfg.label,
-                            gooColor: '#EA580C',
+                            gooColor: '#DA251C',
                             textColor: '#FFFFFF',
                             shine: '#FFF0EB',
                             size: 48,

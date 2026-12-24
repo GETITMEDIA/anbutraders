@@ -31,13 +31,13 @@
         :root {
             --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
             --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            --primary-navy: #071E3D;
-            --secondary-navy: #0B192C;
-            --primary-orange: #EA580C;
-            --primary-orange-hover: #C2410C;
-            --primary-orange-light: #FFF7ED;
-            --accent-amber: #F59E0B;
-            --emerald-green: #10B981;
+            --primary-navy: #004C93;
+            --secondary-navy: #004C93;
+            --primary-orange: #DA251C;
+            --primary-orange-hover: #B91E17;
+            --primary-orange-light: #FDF2F2;
+            --accent-amber: #DA251C;
+            --emerald-green: #00923F;
             --slate-gray: #64748B;
             --border-light: #E2E8F0;
         }
@@ -59,7 +59,7 @@
            1. TOPBAR SECTION (Dark Navy with Verified Contacts)
            ============================================================== */
         .anbu-topbar {
-            background: #071E3D;
+            background: #004C93;
             padding: 9px 0;
             font-size: 13px;
             color: #E2E8F0;
@@ -77,10 +77,10 @@
             transition: color 0.2s ease;
         }
         .topbar-phone-item:hover, .topbar-email-item:hover {
-            color: #F97316;
+            color: #DA251C;
         }
         .topbar-phone-item i, .topbar-email-item i {
-            color: #F97316;
+            color: #DA251C;
             font-size: 12px;
         }
         /* Social links inherit from assets/css/anbu-paint-2026.css */
@@ -93,7 +93,7 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
+            background: linear-gradient(135deg, #DA251C 0%, #DA251C 100%);
             color: #FFFFFF !important;
             font-family: var(--font-heading);
             font-size: 14px;
@@ -102,13 +102,13 @@
             border-radius: 9999px;
             border: none;
             text-decoration: none !important;
-            box-shadow: 0 4px 16px rgba(234, 88, 12, 0.3);
+            box-shadow: 0 4px 16px rgba(218, 37, 28, 0.3);
             transition: all 0.25s ease;
             cursor: pointer;
         }
         .btn-get-quote:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(234, 88, 12, 0.45);
+            box-shadow: 0 8px 24px rgba(218, 37, 28, 0.45);
         }
 
         /* ==============================================================
@@ -164,8 +164,8 @@
             align-items: center;
             max-width: 100%;
             gap: 8px;
-            background: #FFF7ED;
-            border: 1px solid #FFEDD5;
+            background: #FDF2F2;
+            border: 1px solid #FDE8E8;
             color: var(--primary-orange);
             padding: 6px 14px;
             border-radius: 9999px;
@@ -232,18 +232,18 @@
             align-items: center;
             gap: 10px;
             background: #FFFFFF;
-            border: 1px solid #FFEDD5;
+            border: 1px solid #FDE8E8;
             padding: 8px 14px;
             border-radius: 14px;
-            box-shadow: 0 2px 8px rgba(234, 88, 12, 0.04);
+            box-shadow: 0 2px 8px rgba(218, 37, 28, 0.04);
         }
 
         .feature-icon-box {
             width: 36px;
             height: 36px;
             border-radius: 10px;
-            background: #FFF7ED;
-            border: 1px solid #FFEDD5;
+            background: #FDF2F2;
+            border: 1px solid #FDE8E8;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -278,7 +278,7 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
+            background: linear-gradient(135deg, #DA251C 0%, #DA251C 100%);
             color: #FFFFFF !important;
             font-family: var(--font-heading);
             font-size: 14.5px;
@@ -286,12 +286,12 @@
             padding: 14px 30px;
             border-radius: 9999px;
             text-decoration: none !important;
-            box-shadow: 0 10px 24px rgba(234, 88, 12, 0.35);
+            box-shadow: 0 10px 24px rgba(218, 37, 28, 0.35);
             transition: all 0.25s ease;
         }
         .btn-explore-projects:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(234, 88, 12, 0.45);
+            box-shadow: 0 12px 28px rgba(218, 37, 28, 0.45);
         }
 
         .btn-inspection-whatsapp {
@@ -299,22 +299,22 @@
             align-items: center;
             gap: 10px;
             background: #FFFFFF;
-            border: 1.5px solid #22C55E;
-            color: #071E3D !important;
+            border: 1.5px solid #00923F;
+            color: #004C93 !important;
             font-family: var(--font-heading);
             font-size: 14.5px;
             font-weight: 700;
             padding: 13px 26px;
             border-radius: 9999px;
             text-decoration: none !important;
-            box-shadow: 0 4px 14px rgba(34, 197, 94, 0.12);
+            box-shadow: 0 4px 14px rgba(0, 146, 63, 0.12);
             transition: all 0.25s ease;
         }
         .btn-inspection-whatsapp:hover {
-            background: #F0FDF4;
-            border-color: #16A34A;
+            background: #ECFDF3;
+            border-color: #00923F;
             transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(34, 197, 94, 0.2);
+            box-shadow: 0 8px 20px rgba(0, 146, 63, 0.2);
         }
 
         /* RIGHT COLUMN: ARCHITECTURAL FRAME WITH ORANGE CONTOURS */
@@ -332,9 +332,9 @@
             bottom: 10px;
             left: 10px;
             width: 160px;
-            border-top: 5px solid #F97316;
-            border-left: 5px solid #F97316;
-            border-bottom: 5px solid #F97316;
+            border-top: 5px solid #DA251C;
+            border-left: 5px solid #DA251C;
+            border-bottom: 5px solid #DA251C;
             border-right: none;
             border-radius: 42px 0 0 42px;
             pointer-events: none;
@@ -347,8 +347,8 @@
             bottom: 0px;
             width: 120px;
             height: 80px;
-            border-left: 5px solid #EA580C;
-            border-bottom: 5px solid #EA580C;
+            border-left: 5px solid #DA251C;
+            border-bottom: 5px solid #DA251C;
             border-top: none;
             border-right: none;
             border-radius: 0 0 0 52px;
@@ -363,8 +363,8 @@
             border-radius: 36px 16px 16px 36px;
             overflow: hidden;
             border: 4px solid #FFFFFF;
-            box-shadow: 0 25px 60px -15px rgba(7, 30, 61, 0.22);
-            background: #0B192C;
+            box-shadow: 0 25px 60px -15px rgba(0, 76, 147, 0.22);
+            background: #004C93;
             z-index: 5;
         }
 
@@ -400,26 +400,26 @@
         .badge-top-right {
             top: 24px;
             right: 24px;
-            color: #071E3D;
+            color: #004C93;
         }
         .badge-bottom-left {
             bottom: 24px;
             left: 24px;
-            color: #059669;
+            color: #00923F;
         }
         .pulse-dot-green {
             width: 9px;
             height: 9px;
-            background: #10B981;
+            background: #00923F;
             border-radius: 50%;
             display: inline-block;
-            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+            box-shadow: 0 0 0 3px rgba(0, 146, 63, 0.25);
             animation: pulse-green 1.8s infinite;
         }
         @keyframes pulse-green {
-            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5); }
-            70% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+            0% { box-shadow: 0 0 0 0 rgba(0, 146, 63, 0.5); }
+            70% { box-shadow: 0 0 0 8px rgba(0, 146, 63, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 146, 63, 0); }
         }
 
         /* BOTTOM STATISTICS STRIP (Four Cards) */
@@ -461,8 +461,8 @@
             width: 50px;
             height: 50px;
             border-radius: 14px;
-            background: #FFF7ED;
-            border: 1px solid #FFEDD5;
+            background: #FDF2F2;
+            border: 1px solid #FDE8E8;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -502,22 +502,22 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            box-shadow: 0 6px 20px rgba(7, 30, 61, 0.04);
+            box-shadow: 0 6px 20px rgba(0, 76, 147, 0.04);
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
             position: relative;
         }
         .contact-feature-card:hover {
             transform: translateY(-5px);
-            border-color: #FED7AA;
-            box-shadow: 0 16px 36px rgba(234, 88, 12, 0.09);
+            border-color: #F5C6C4;
+            box-shadow: 0 16px 36px rgba(218, 37, 28, 0.09);
         }
         .contact-feature-card.whatsapp-featured {
-            background: linear-gradient(180deg, #FFFFFF 0%, #F0FDF4 100%);
-            border-color: #BBF7D0;
+            background: linear-gradient(180deg, #FFFFFF 0%, #ECFDF3 100%);
+            border-color: #BBE5CB;
         }
         .contact-feature-card.whatsapp-featured:hover {
-            border-color: #86EFAC;
-            box-shadow: 0 16px 36px rgba(34, 197, 94, 0.12);
+            border-color: #80CA9F;
+            box-shadow: 0 16px 36px rgba(0, 146, 63, 0.12);
         }
 
         .card-icon-pill {
@@ -531,19 +531,19 @@
             margin-bottom: 22px;
         }
         .icon-pill-phone {
-            background: #FFF7ED;
-            color: #EA580C;
-            border: 1px solid #FFEDD5;
+            background: #FDF2F2;
+            color: #DA251C;
+            border: 1px solid #FDE8E8;
         }
         .icon-pill-wa {
-            background: #DCFCE7;
-            color: #16A34A;
-            border: 1px solid #BBF7D0;
+            background: #ECFDF3;
+            color: #00923F;
+            border: 1px solid #BBE5CB;
         }
         .icon-pill-mail {
-            background: #EFF6FF;
-            color: #071E3D;
-            border: 1px solid #DBEAFE;
+            background: #EEF5FC;
+            color: #004C93;
+            border: 1px solid #EEF5FC;
         }
 
         .contact-card-label {
@@ -552,14 +552,14 @@
             font-weight: 800;
             letter-spacing: 0.05em;
             text-transform: uppercase;
-            color: #EA580C;
+            color: #DA251C;
             margin-bottom: 4px;
         }
         .contact-card-title {
             font-family: var(--font-heading);
             font-weight: 800;
             font-size: 22px;
-            color: #071E3D;
+            color: #004C93;
             margin-bottom: 6px;
         }
         .contact-card-sub {
@@ -573,14 +573,14 @@
             font-family: var(--font-heading);
             font-weight: 800;
             font-size: 20px;
-            color: #071E3D;
+            color: #004C93;
             text-decoration: none;
             display: block;
             margin-bottom: 4px;
             transition: color 0.2s ease;
         }
         .card-highlight-number:hover {
-            color: #EA580C;
+            color: #DA251C;
         }
 
         .contact-btn-action {
@@ -597,29 +597,29 @@
             margin-top: 14px;
         }
         .btn-action-call {
-            background: #FFF7ED;
-            color: #EA580C !important;
-            border: 1px solid #FFEDD5;
+            background: #FDF2F2;
+            color: #DA251C !important;
+            border: 1px solid #FDE8E8;
         }
         .btn-action-call:hover {
-            background: #EA580C;
+            background: #DA251C;
             color: #FFFFFF !important;
         }
         .btn-action-wa {
-            background: #16A34A;
+            background: #00923F;
             color: #FFFFFF !important;
-            box-shadow: 0 4px 14px rgba(22, 163, 74, 0.25);
+            box-shadow: 0 4px 14px rgba(0, 146, 63, 0.25);
         }
         .btn-action-wa:hover {
-            background: #15803D;
+            background: #007532;
             transform: translateY(-2px);
         }
         .btn-action-email {
-            background: #071E3D;
+            background: #004C93;
             color: #FFFFFF !important;
         }
         .btn-action-email:hover {
-            background: #0B2545;
+            background: #004C93;
             transform: translateY(-2px);
         }
 
@@ -642,8 +642,8 @@
             transition: all 0.3s ease;
         }
         .branch-yard-card:hover {
-            border-color: #EA580C;
-            box-shadow: 0 12px 30px rgba(234, 88, 12, 0.08);
+            border-color: #DA251C;
+            box-shadow: 0 12px 30px rgba(218, 37, 28, 0.08);
             transform: translateY(-4px);
         }
         .branch-yard-header {
@@ -660,19 +660,19 @@
             text-transform: uppercase;
             padding: 5px 14px;
             border-radius: 9999px;
-            background: #FFF7ED;
-            color: #EA580C;
-            border: 1px solid #FFEDD5;
+            background: #FDF2F2;
+            color: #DA251C;
+            border: 1px solid #FDE8E8;
         }
         .branch-yard-badge.sedarapet-badge {
-            background: #EFF6FF;
-            color: #071E3D;
-            border-color: #DBEAFE;
+            background: #EEF5FC;
+            color: #004C93;
+            border-color: #EEF5FC;
         }
         .branch-yard-status {
             font-size: 12.5px;
             font-weight: 600;
-            color: #10B981;
+            color: #00923F;
             display: inline-flex;
             align-items: center;
             gap: 6px;
@@ -680,7 +680,7 @@
         .branch-pulse-dot {
             width: 8px;
             height: 8px;
-            background: #10B981;
+            background: #00923F;
             border-radius: 50%;
             display: inline-block;
         }
@@ -688,7 +688,7 @@
             font-family: var(--font-heading);
             font-weight: 800;
             font-size: 20px;
-            color: #071E3D;
+            color: #004C93;
             margin-bottom: 8px;
         }
         .branch-yard-address {
@@ -701,7 +701,7 @@
             gap: 10px;
         }
         .branch-yard-address i {
-            color: #EA580C;
+            color: #DA251C;
             font-size: 16px;
             margin-top: 3px;
         }
@@ -729,7 +729,7 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            background: #071E3D;
+            background: #004C93;
             color: #FFFFFF !important;
             font-family: var(--font-heading);
             font-size: 13.5px;
@@ -740,7 +740,7 @@
             transition: all 0.2s ease;
         }
         .btn-yard-call:hover {
-            background: #0B2545;
+            background: #004C93;
         }
         .btn-yard-direction {
             flex: 1;
@@ -748,9 +748,9 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            background: #FFF7ED;
-            color: #EA580C !important;
-            border: 1px solid #FFEDD5;
+            background: #FDF2F2;
+            color: #DA251C !important;
+            border: 1px solid #FDE8E8;
             font-family: var(--font-heading);
             font-size: 13.5px;
             font-weight: 700;
@@ -760,7 +760,7 @@
             transition: all 0.2s ease;
         }
         .btn-yard-direction:hover {
-            background: #EA580C;
+            background: #DA251C;
             color: #FFFFFF !important;
         }
 
@@ -777,7 +777,7 @@
             border: 1px solid #E2E8F0;
             border-radius: 28px;
             padding: 38px 34px;
-            box-shadow: 0 8px 30px rgba(7, 30, 61, 0.05);
+            box-shadow: 0 8px 30px rgba(0, 76, 147, 0.05);
             height: 100%;
         }
         .form-section-tag {
@@ -786,7 +786,7 @@
             font-weight: 800;
             letter-spacing: 0.06em;
             text-transform: uppercase;
-            color: #EA580C;
+            color: #DA251C;
             margin-bottom: 6px;
             display: block;
         }
@@ -814,7 +814,7 @@
             gap: 6px;
         }
         .form-label-styled i {
-            color: #EA580C;
+            color: #DA251C;
             font-size: 12px;
         }
         .form-input-styled {
@@ -829,13 +829,13 @@
         }
         .form-input-styled:focus {
             background: #FFFFFF;
-            border-color: #EA580C;
-            box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.12);
+            border-color: #DA251C;
+            box-shadow: 0 0 0 4px rgba(218, 37, 28, 0.12);
             outline: none;
         }
 
         .btn-submit-whatsapp-direct {
-            background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+            background: linear-gradient(135deg, #00923F 0%, #00923F 100%);
             color: #FFFFFF !important;
             font-family: var(--font-heading);
             font-weight: 700;
@@ -848,13 +848,13 @@
             justify-content: center;
             gap: 10px;
             width: 100%;
-            box-shadow: 0 6px 18px rgba(16, 185, 129, 0.3);
+            box-shadow: 0 6px 18px rgba(0, 146, 63, 0.3);
             transition: all 0.25s ease;
             cursor: pointer;
         }
         .btn-submit-whatsapp-direct:hover {
             transform: translateY(-2px);
-            box-shadow: 0 10px 24px rgba(16, 185, 129, 0.45);
+            box-shadow: 0 10px 24px rgba(0, 146, 63, 0.45);
         }
 
         /* Map Card */
@@ -863,7 +863,7 @@
             border: 1px solid #E2E8F0;
             border-radius: 28px;
             padding: 34px;
-            box-shadow: 0 8px 30px rgba(7, 30, 61, 0.05);
+            box-shadow: 0 8px 30px rgba(0, 76, 147, 0.05);
             height: 100%;
             display: flex;
             flex-direction: column;
@@ -895,7 +895,7 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            background: #071E3D;
+            background: #004C93;
             color: #FFFFFF !important;
             font-family: var(--font-heading);
             font-size: 14px;
@@ -906,7 +906,7 @@
             transition: all 0.2s ease;
         }
         .btn-open-gmaps:hover {
-            background: #0B2545;
+            background: #004C93;
             transform: translateY(-2px);
         }
         .btn-share-pin {
@@ -914,9 +914,9 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            background: #FFF7ED;
-            color: #EA580C !important;
-            border: 1px solid #FFEDD5;
+            background: #FDF2F2;
+            color: #DA251C !important;
+            border: 1px solid #FDE8E8;
             font-family: var(--font-heading);
             font-size: 14px;
             font-weight: 700;
@@ -926,7 +926,7 @@
             transition: all 0.2s ease;
         }
         .btn-share-pin:hover {
-            background: #FFEDD5;
+            background: #FDE8E8;
             transform: translateY(-2px);
         }
 
@@ -952,8 +952,8 @@
         }
         .brand-logo-pill:hover {
             transform: translateY(-3px);
-            border-color: #EA580C;
-            box-shadow: 0 10px 20px rgba(234, 88, 12, 0.12);
+            border-color: #DA251C;
+            box-shadow: 0 10px 20px rgba(218, 37, 28, 0.12);
         }
         .brand-pill-text {
             font-family: var(--font-heading);
@@ -1361,14 +1361,14 @@
                             <div class="card-icon-pill icon-pill-wa">
                                 <i class="fab fa-whatsapp"></i>
                             </div>
-                            <div class="contact-card-label" style="color: #16A34A;">FAST 24/7 SUPPORT</div>
+                            <div class="contact-card-label" style="color: #00923F;">FAST 24/7 SUPPORT</div>
                             <h3 class="contact-card-title">WhatsApp Fast Desk</h3>
                             <p class="contact-card-sub">
                                 Send room photos, architectural elevations, or specific shade codes for an instant estimate.
                             </p>
                         </div>
                         <div>
-                            <div class="card-highlight-number" style="color: #16A34A;">+91 96263 25204</div>
+                            <div class="card-highlight-number" style="color: #00923F;">+91 96263 25204</div>
                             <div class="text-secondary small mb-2">Active response in &lt; 10 minutes</div>
                             <a href="https://wa.me/9626325204?text=Hello%20Anbu%20Paints,%20I%20would%20like%20to%20enquire%20about%20paints%20pricing%20and%20availability." target="_blank" rel="noopener noreferrer" class="contact-btn-action btn-action-wa">
                                 Start WhatsApp Chat <i class="fa fa-arrow-right"></i>
@@ -1384,7 +1384,7 @@
                             <div class="card-icon-pill icon-pill-mail">
                                 <i class="fa fa-envelope-open-text"></i>
                             </div>
-                            <div class="contact-card-label" style="color: #071E3D;">OFFICIAL CORRESPONDENCE</div>
+                            <div class="contact-card-label" style="color: #004C93;">OFFICIAL CORRESPONDENCE</div>
                             <h3 class="contact-card-title">Official Email Desk</h3>
                             <p class="contact-card-sub">
                                 Submit BOQs, architect specifications, commercial project schedules, or dealer tenders.
@@ -1459,7 +1459,7 @@
                             </div>
                             <h3 class="branch-yard-title">Sedarapet Branch &amp; Stockyard</h3>
                             <div class="branch-yard-address">
-                                <i class="fa fa-map-marker-alt" style="color: #071E3D;"></i>
+                                <i class="fa fa-map-marker-alt" style="color: #004C93;"></i>
                                 <a href="https://maps.app.goo.gl/NRr4yAn8EpVjEPzx5" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;" title="Open in Google Maps"><span>No. 76/3, Pondy - Mailam Main Road, next to Sri Sathya Saw Mill, Sedarapet, Tamil Nadu – 605 111</span></a>
                             </div>
                             <div class="branch-yard-timing">
@@ -1605,25 +1605,25 @@
                 <!-- 1. Asian Paints -->
                 <div class="col-lg-3 col-md-6 col-6">
                     <a href="asianpant.html" class="brand-logo-pill text-decoration-none">
-                        <span class="brand-pill-text" style="color: #EA580C;"><span style="color: #E11D48;">ap</span> asianpaints</span>
+                        <span class="brand-pill-text" style="color: #DA251C;"><span style="color: #DA251C;">ap</span> asianpaints</span>
                     </a>
                 </div>
                 <!-- 2. Berger -->
                 <div class="col-lg-3 col-md-6 col-6">
                     <a href="burger.html" class="brand-logo-pill text-decoration-none">
-                        <span class="brand-pill-text" style="color: #071E3D;"><span style="color: #E11D48;"><i class="fa fa-shield-alt me-1"></i></span>Berger</span>
+                        <span class="brand-pill-text" style="color: #004C93;"><span style="color: #DA251C;"><i class="fa fa-shield-alt me-1"></i></span>Berger</span>
                     </a>
                 </div>
                 <!-- 3. JSW Paints -->
                 <div class="col-lg-3 col-md-6 col-6">
                     <a href="jsw.html" class="brand-logo-pill text-decoration-none">
-                        <span class="brand-pill-text" style="color: #059669;"><i class="fa fa-leaf me-1"></i>JSW PAINTS</span>
+                        <span class="brand-pill-text" style="color: #00923F;"><i class="fa fa-leaf me-1"></i>JSW PAINTS</span>
                     </a>
                 </div>
                 <!-- 4. Birla White -->
                 <div class="col-lg-3 col-md-6 col-6">
                     <a href="wallputty.html" class="brand-logo-pill text-decoration-none">
-                        <span class="brand-pill-text" style="color: #0284C7;"><i class="fa fa-layer-group me-1"></i>Birla White</span>
+                        <span class="brand-pill-text" style="color: #004C93;"><i class="fa fa-layer-group me-1"></i>Birla White</span>
                     </a>
                 </div>
             </div>
@@ -1639,7 +1639,7 @@
                 <div class="modal-header border-0 pb-0 pt-4 px-4">
                     <div>
                         <span class="form-section-tag mb-1">AP ANBU PAINTS</span>
-                        <h4 class="modal-title fw-bold" id="quoteModalLabel" style="color: #071E3D;">Request a Free Paint Quote</h4>
+                        <h4 class="modal-title fw-bold" id="quoteModalLabel" style="color: #004C93;">Request a Free Paint Quote</h4>
                     </div>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
@@ -1890,9 +1890,9 @@
                     glCanvas: '#navVenomGlCanvas',
                     handCanvas: '#navVenomHandCanvas',
                     label: 'Get a Quote <i class="fa fa-arrow-right ms-1"></i>',
-                    gooColor: '#EA580C',
+                    gooColor: '#DA251C',
                     textColor: '#FFFFFF',
-                    shine: '#FFF5EB',
+                    shine: '#FDF2F2',
                     size: 42,
                     cursor: 'native',
                     autoplay: false,

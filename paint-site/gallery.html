@@ -31,11 +31,11 @@
         :root {
             --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
             --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            --primary-navy: #071E3D;
-            --primary-orange: #EA580C;
-            --primary-orange-hover: #C2410C;
-            --secondary-navy: #0B192C;
-            --accent-amber: #F59E0B;
+            --primary-navy: #004C93;
+            --primary-orange: #DA251C;
+            --primary-orange-hover: #B91E17;
+            --secondary-navy: #004C93;
+            --accent-amber: #DA251C;
         }
 
         body {
@@ -49,7 +49,7 @@
            1. TOPBAR SECTION (Dark Navy with Verified Contacts)
            ============================================================== */
         .anbu-topbar {
-            background: #071E3D;
+            background: #004C93;
             padding: 9px 0;
             font-size: 13px;
             color: #E2E8F0;
@@ -67,10 +67,10 @@
             transition: color 0.2s ease;
         }
         .topbar-phone-item:hover, .topbar-email-item:hover {
-            color: #F97316;
+            color: #DA251C;
         }
         .topbar-phone-item i, .topbar-email-item i {
-            color: #F97316;
+            color: #DA251C;
             font-size: 12px;
         }
         /* Social links inherit from assets/css/anbu-paint-2026.css */
@@ -83,7 +83,7 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
+            background: linear-gradient(135deg, #DA251C 0%, #DA251C 100%);
             color: #FFFFFF !important;
             font-family: var(--font-heading);
             font-size: 14px;
@@ -92,13 +92,13 @@
             border-radius: 9999px;
             border: none;
             text-decoration: none !important;
-            box-shadow: 0 4px 16px rgba(234, 88, 12, 0.3);
+            box-shadow: 0 4px 16px rgba(218, 37, 28, 0.3);
             transition: all 0.25s ease;
             cursor: pointer;
         }
         .btn-get-quote:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(234, 88, 12, 0.45);
+            box-shadow: 0 8px 24px rgba(218, 37, 28, 0.45);
         }
 
         /* ==============================================================
@@ -116,9 +116,9 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: #EFF6FF;
-            border: 1px solid rgba(30, 64, 175, 0.15);
-            color: #1E40AF;
+            background: #EEF5FC;
+            border: 1px solid rgba(0, 76, 147, 0.15);
+            color: #004C93;
             padding: 7px 18px;
             border-radius: 9999px;
             font-family: var(--font-heading);
@@ -161,13 +161,13 @@
             display: inline-flex;
             align-items: center;
             gap: 12px;
-            background: #FFF7ED;
-            border: 1px solid #FFEDD5;
+            background: #FDF2F2;
+            border: 1px solid #FDE8E8;
             padding: 9px 16px;
             border-radius: 14px;
         }
         .hero-feature-icon {
-            color: #EA580C;
+            color: #DA251C;
             font-size: 18px;
             display: flex;
             align-items: center;
@@ -197,7 +197,7 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: linear-gradient(135deg, #EA580C 0%, #F97316 100%);
+            background: linear-gradient(135deg, #DA251C 0%, #DA251C 100%);
             color: #FFFFFF !important;
             font-family: var(--font-heading);
             font-size: 14.5px;
@@ -205,20 +205,20 @@
             padding: 13px 28px;
             border-radius: 9999px;
             text-decoration: none !important;
-            box-shadow: 0 8px 24px rgba(234, 88, 12, 0.3);
+            box-shadow: 0 8px 24px rgba(218, 37, 28, 0.3);
             transition: all 0.3s ease;
         }
         .btn-hero-orange:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(234, 88, 12, 0.42);
+            box-shadow: 0 12px 28px rgba(218, 37, 28, 0.42);
         }
         .btn-hero-outline {
             display: inline-flex;
             align-items: center;
             gap: 8px;
             background: #FFFFFF;
-            border: 1.5px solid #071E3D;
-            color: #071E3D !important;
+            border: 1.5px solid #004C93;
+            color: #004C93 !important;
             font-family: var(--font-heading);
             font-size: 14.5px;
             font-weight: 700;
@@ -228,7 +228,7 @@
             transition: all 0.25s ease;
         }
         .btn-hero-outline:hover {
-            background: #071E3D;
+            background: #004C93;
             color: #FFFFFF !important;
             transform: translateY(-2px);
         }
@@ -242,7 +242,7 @@
             width: 24px;
             height: 8px;
             border-radius: 9999px;
-            background: #EA580C;
+            background: #DA251C;
         }
         .hero-dot-inactive {
             width: 8px;
@@ -266,7 +266,7 @@
             bottom: -10px;
             width: calc(100% + 15px);
             height: calc(100% + 15px);
-            background: linear-gradient(135deg, rgba(254, 215, 170, 0.2) 0%, rgba(249, 115, 22, 0.22) 50%, rgba(234, 88, 12, 0.28) 100%);
+            background: linear-gradient(135deg, rgba(254, 215, 170, 0.2) 0%, rgba(218, 37, 28, 0.22) 50%, rgba(218, 37, 28, 0.28) 100%);
             border-radius: 230px 230px 60px 48px;
             pointer-events: none;
             z-index: 1;
@@ -278,8 +278,8 @@
             border-radius: 220px 220px 50px 40px;
             overflow: hidden;
             border: 4px solid #FFFFFF;
-            box-shadow: 0 25px 60px -15px rgba(7, 30, 61, 0.22);
-            background: #FFF7ED;
+            box-shadow: 0 25px 60px -15px rgba(0, 76, 147, 0.22);
+            background: #FDF2F2;
             z-index: 3;
         }
         .hero-arch-img {
@@ -300,7 +300,7 @@
             width: 225px;
             height: auto;
             z-index: 10;
-            filter: drop-shadow(0 20px 30px rgba(7, 30, 61, 0.38)) drop-shadow(0 8px 16px rgba(234, 88, 12, 0.25));
+            filter: drop-shadow(0 20px 30px rgba(0, 76, 147, 0.38)) drop-shadow(0 8px 16px rgba(218, 37, 28, 0.25));
             pointer-events: none;
             animation: floatHeroCan 4.5s ease-in-out infinite;
         }
@@ -334,9 +334,9 @@
             width: 48px;
             height: 48px;
             border-radius: 12px;
-            background: #FFF7ED;
-            border: 1px solid #FFEDD5;
-            color: #EA580C;
+            background: #FDF2F2;
+            border: 1px solid #FDE8E8;
+            color: #DA251C;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -347,7 +347,7 @@
             font-family: var(--font-heading);
             font-size: 14.5px;
             font-weight: 800;
-            color: #071E3D;
+            color: #004C93;
             margin-bottom: 2px;
             line-height: 1.2;
         }
@@ -372,7 +372,7 @@
             font-weight: 800;
             letter-spacing: 1.5px;
             text-transform: uppercase;
-            color: #EA580C;
+            color: #DA251C;
             display: block;
             margin-bottom: 6px;
         }
@@ -380,7 +380,7 @@
             font-family: var(--font-heading);
             font-size: clamp(26px, 3.2vw, 40px);
             font-weight: 800;
-            color: #071E3D;
+            color: #004C93;
             letter-spacing: -0.02em;
             margin-bottom: 10px;
         }
@@ -420,10 +420,10 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
         }
         .swatch-pill.active {
-            background: #FFF7ED;
-            border-color: #EA580C;
-            color: #EA580C;
-            box-shadow: 0 4px 14px rgba(234, 88, 12, 0.2);
+            background: #FDF2F2;
+            border-color: #DA251C;
+            color: #DA251C;
+            box-shadow: 0 4px 14px rgba(218, 37, 28, 0.2);
             transform: translateY(-2px);
         }
         .swatch-color-dot {
@@ -439,7 +439,7 @@
             background: #FFFFFF;
             border-radius: 28px;
             overflow: hidden;
-            box-shadow: 0 25px 60px -15px rgba(7, 30, 61, 0.16);
+            box-shadow: 0 25px 60px -15px rgba(0, 76, 147, 0.16);
             border: 1px solid #E2E8F0;
             max-width: 1100px;
             margin: 0 auto;
@@ -479,7 +479,7 @@
         .mood-shade-code {
             font-size: 15px;
             font-weight: 600;
-            color: #FED7AA;
+            color: #F5C6C4;
             margin-bottom: 18px;
         }
         .mood-shade-desc {
@@ -492,7 +492,7 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: #EA580C;
+            background: #DA251C;
             color: #FFFFFF !important;
             font-family: var(--font-heading);
             font-size: 14px;
@@ -505,7 +505,7 @@
             width: fit-content;
         }
         .btn-mood-inquire:hover {
-            background: #C2410C;
+            background: #B91E17;
             transform: translateY(-2px);
             box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
         }
@@ -515,7 +515,7 @@
             height: 100%;
             min-height: 420px;
             overflow: hidden;
-            background: #0B192C;
+            background: #004C93;
         }
         .mood-room-img {
             width: 100%;
@@ -550,7 +550,7 @@
             gap: 12px;
         }
         .mood-meta-icon {
-            color: #EA580C;
+            color: #DA251C;
             font-size: 18px;
         }
         .mood-meta-label {
@@ -563,7 +563,7 @@
             font-family: var(--font-heading);
             font-size: 13.5px;
             font-weight: 800;
-            color: #071E3D;
+            color: #004C93;
         }
 
         /* ==============================================================
@@ -594,14 +594,14 @@
         }
         .solution-filter-btn:hover {
             border-color: #CBD5E1;
-            color: #071E3D;
+            color: #004C93;
             transform: translateY(-1px);
         }
         .solution-filter-btn.active {
-            background: #071E3D;
-            border-color: #071E3D;
+            background: #004C93;
+            border-color: #004C93;
             color: #FFFFFF;
-            box-shadow: 0 4px 14px rgba(7, 30, 61, 0.25);
+            box-shadow: 0 4px 14px rgba(0, 76, 147, 0.25);
         }
 
         .solution-card {
@@ -609,7 +609,7 @@
             border-radius: 20px;
             overflow: hidden;
             border: 1px solid #E2E8F0;
-            box-shadow: 0 10px 25px -5px rgba(7, 30, 61, 0.06);
+            box-shadow: 0 10px 25px -5px rgba(0, 76, 147, 0.06);
             display: flex;
             flex-direction: column;
             height: 100%;
@@ -617,14 +617,14 @@
         }
         .solution-card:hover {
             transform: translateY(-6px);
-            box-shadow: 0 20px 40px -10px rgba(7, 30, 61, 0.16);
+            box-shadow: 0 20px 40px -10px rgba(0, 76, 147, 0.16);
             border-color: #CBD5E1;
         }
         .solution-thumb-wrap {
             height: 200px;
             position: relative;
             overflow: hidden;
-            background: #0B192C;
+            background: #004C93;
             cursor: pointer;
         }
         .solution-thumb-img {
@@ -653,12 +653,12 @@
             -webkit-backdrop-filter: blur(8px);
             box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
         }
-        .tag-asian { background: rgba(225, 29, 72, 0.92); }
+        .tag-asian { background: rgba(218, 37, 28, 0.92); }
         .tag-berger { background: rgba(217, 119, 6, 0.92); }
-        .tag-jsw { background: rgba(5, 150, 105, 0.92); }
-        .tag-weather { background: rgba(2, 132, 199, 0.92); }
+        .tag-jsw { background: rgba(0, 146, 63, 0.92); }
+        .tag-weather { background: rgba(0, 76, 147, 0.92); }
         .tag-texture { background: rgba(126, 34, 206, 0.92); }
-        .tag-waterproof { background: rgba(30, 64, 175, 0.92); }
+        .tag-waterproof { background: rgba(0, 76, 147, 0.92); }
         .tag-wood { background: rgba(120, 53, 15, 0.92); }
         .tag-depot { background: rgba(51, 65, 85, 0.92); }
 
@@ -673,7 +673,7 @@
             font-family: var(--font-heading);
             font-size: 15.5px;
             font-weight: 800;
-            color: #071E3D;
+            color: #004C93;
             line-height: 1.35;
             margin-bottom: 6px;
         }
@@ -705,38 +705,38 @@
         }
         .btn-action-preview {
             background: #FFFFFF;
-            border: 1.5px solid #0284C7;
-            color: #0284C7;
+            border: 1.5px solid #004C93;
+            color: #004C93;
         }
         .btn-action-preview:hover {
-            background: #0284C7;
+            background: #004C93;
             color: #FFFFFF;
         }
         .btn-action-quote {
             background: #FFFFFF;
-            border: 1.5px solid #16A34A;
-            color: #16A34A;
+            border: 1.5px solid #00923F;
+            color: #00923F;
         }
         .btn-action-quote:hover {
-            background: #16A34A;
+            background: #00923F;
             color: #FFFFFF;
         }
         .btn-action-details {
             background: #FFFFFF;
-            border: 1.5px solid #071E3D;
-            color: #071E3D;
+            border: 1.5px solid #004C93;
+            color: #004C93;
         }
         .btn-action-details:hover {
-            background: #071E3D;
+            background: #004C93;
             color: #FFFFFF;
         }
         .btn-action-order {
-            background: #EA580C;
-            border: 1.5px solid #EA580C;
+            background: #DA251C;
+            border: 1.5px solid #DA251C;
             color: #FFFFFF;
         }
         .btn-action-order:hover {
-            background: #C2410C;
+            background: #B91E17;
         }
 
         /* ==============================================================
@@ -761,8 +761,8 @@
         }
         .brand-logo-pill:hover {
             transform: translateY(-3px);
-            border-color: #EA580C;
-            box-shadow: 0 10px 20px rgba(234, 88, 12, 0.12);
+            border-color: #DA251C;
+            box-shadow: 0 10px 20px rgba(218, 37, 28, 0.12);
         }
         .brand-pill-text {
             font-family: var(--font-heading);
@@ -1070,31 +1070,31 @@
             <!-- 9 Interactive Color Swatch Pills -->
             <div class="swatches-scroll-row" id="swatchesBar">
                 <button type="button" class="swatch-pill active" onclick="pickColorMood(0)">
-                    <span class="swatch-color-dot" style="background-color: #B22222;"></span>
+                    <span class="swatch-color-dot" style="background-color: #DA251C;"></span>
                     <span>Crimson Royale</span>
                 </button>
                 <button type="button" class="swatch-pill" onclick="pickColorMood(1)">
-                    <span class="swatch-color-dot" style="background-color: #1E40AF;"></span>
+                    <span class="swatch-color-dot" style="background-color: #004C93;"></span>
                     <span>Ocean Azure</span>
                 </button>
                 <button type="button" class="swatch-pill" onclick="pickColorMood(2)">
-                    <span class="swatch-color-dot" style="background-color: #15803D;"></span>
+                    <span class="swatch-color-dot" style="background-color: #007532;"></span>
                     <span>Emerald Forest</span>
                 </button>
                 <button type="button" class="swatch-pill" onclick="pickColorMood(3)">
-                    <span class="swatch-color-dot" style="background-color: #EAB308;"></span>
+                    <span class="swatch-color-dot" style="background-color: #DA251C;"></span>
                     <span>Sunlight Amber</span>
                 </button>
                 <button type="button" class="swatch-pill" onclick="pickColorMood(4)">
-                    <span class="swatch-color-dot" style="background-color: #C2410C;"></span>
+                    <span class="swatch-color-dot" style="background-color: #B91E17;"></span>
                     <span>Terracotta Spice</span>
                 </button>
                 <button type="button" class="swatch-pill" onclick="pickColorMood(5)">
-                    <span class="swatch-color-dot" style="background-color: #7E22CE;"></span>
+                    <span class="swatch-color-dot" style="background-color: #004C93;"></span>
                     <span>Imperial Violet</span>
                 </button>
                 <button type="button" class="swatch-pill" onclick="pickColorMood(6)">
-                    <span class="swatch-color-dot" style="background-color: #DB2777;"></span>
+                    <span class="swatch-color-dot" style="background-color: #B91E17;"></span>
                     <span>Blush Rose</span>
                 </button>
                 <button type="button" class="swatch-pill" onclick="pickColorMood(7)">
@@ -1102,7 +1102,7 @@
                     <span>Nordic Platinum</span>
                 </button>
                 <button type="button" class="swatch-pill" onclick="pickColorMood(8)">
-                    <span class="swatch-color-dot" style="background-color: #78350F;"></span>
+                    <span class="swatch-color-dot" style="background-color: #B91E17;"></span>
                     <span>Hazelnut Mocha</span>
                 </button>
             </div>
@@ -1112,7 +1112,7 @@
                 <div class="row g-0 align-items-stretch">
                     <!-- Left: Deep Rich Matching Color Pane -->
                     <div class="col-lg-5 col-12">
-                        <div class="mood-color-pane" id="moodColorPane" style="background-color: #8B1A1A;">
+                        <div class="mood-color-pane" id="moodColorPane" style="background-color: #B91E17;">
                             <span class="mood-badge-accent" id="moodBadgeText">LUXURY INTERIOR ACCENT</span>
                             <h3 class="mood-shade-title" id="moodTitle">Crimson Royale</h3>
                             <div class="mood-shade-code" id="moodCode">Asian Paints Royale Extra &bull; Code: AP-5027</div>
@@ -1130,7 +1130,7 @@
                     <div class="col-lg-7 col-12">
                         <div class="mood-photo-pane">
                             <img src="img/service-interior.jpg" alt="Luxury Room Accent Wall Mood Preview" class="mood-room-img" id="moodRoomImg">
-                            <div class="mood-room-tint-overlay" id="moodTintOverlay" style="background-color: #8B1A1A;"></div>
+                            <div class="mood-room-tint-overlay" id="moodTintOverlay" style="background-color: #B91E17;"></div>
                         </div>
                     </div>
                 </div>
@@ -1545,25 +1545,25 @@
                 <!-- 1. Asian Paints -->
                 <div class="col-lg-3 col-md-6 col-6">
                     <a href="asianpant.html" class="brand-logo-pill text-decoration-none">
-                        <span class="brand-pill-text" style="color: #EA580C;"><span style="color: #E11D48;">ap</span> asianpaints</span>
+                        <span class="brand-pill-text" style="color: #DA251C;"><span style="color: #DA251C;">ap</span> asianpaints</span>
                     </a>
                 </div>
                 <!-- 2. Berger -->
                 <div class="col-lg-3 col-md-6 col-6">
                     <a href="burger.html" class="brand-logo-pill text-decoration-none">
-                        <span class="brand-pill-text" style="color: #071E3D;"><span style="color: #E11D48;"><i class="fa fa-shield-alt me-1"></i></span>Berger</span>
+                        <span class="brand-pill-text" style="color: #004C93;"><span style="color: #DA251C;"><i class="fa fa-shield-alt me-1"></i></span>Berger</span>
                     </a>
                 </div>
                 <!-- 3. JSW Paints -->
                 <div class="col-lg-3 col-md-6 col-6">
                     <a href="jsw.html" class="brand-logo-pill text-decoration-none">
-                        <span class="brand-pill-text" style="color: #059669;"><i class="fa fa-leaf me-1"></i>JSW PAINTS</span>
+                        <span class="brand-pill-text" style="color: #00923F;"><i class="fa fa-leaf me-1"></i>JSW PAINTS</span>
                     </a>
                 </div>
                 <!-- 4. Birla White -->
                 <div class="col-lg-3 col-md-6 col-6">
                     <a href="wallputty.html" class="brand-logo-pill text-decoration-none">
-                        <span class="brand-pill-text" style="color: #0284C7;"><i class="fa fa-layer-group me-1"></i>Birla White</span>
+                        <span class="brand-pill-text" style="color: #004C93;"><i class="fa fa-layer-group me-1"></i>Birla White</span>
                     </a>
                 </div>
             </div>
@@ -1605,7 +1605,7 @@
                 <div class="modal-header border-0 pb-0 pt-4 px-4">
                     <div>
                         <span class="section-eyebrow mb-1">ANBU PAINTS</span>
-                        <h4 class="modal-title fw-bold" id="quoteModalLabel" style="color: #071E3D;">Request a Free Paint Quote</h4>
+                        <h4 class="modal-title fw-bold" id="quoteModalLabel" style="color: #004C93;">Request a Free Paint Quote</h4>
                     </div>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>

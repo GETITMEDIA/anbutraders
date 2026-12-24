@@ -6,12 +6,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  --anbu-navy: #062B5B;
-  --anbu-navy-dark: #03162F;
-  --anbu-navy-deep: #020D1D;
-  --anbu-orange: #EA5A06;
-  --anbu-orange-hover: #d34e04;
-  --anbu-orange-glow: rgba(234, 90, 6, 0.35);
+  --anbu-navy: #004C93;
+  --anbu-navy-dark: #00315E;
+  --anbu-navy-deep: #00315E;
+  --anbu-orange: #DA251C;
+  --anbu-orange-hover: #B91E17;
+  --anbu-orange-glow: rgba(218, 37, 28, 0.35);
   --anbu-white: #FFFFFF;
   --anbu-grey-bg: #F7F8FA;
   --anbu-grey-light: #F1F5F9;
@@ -23,9 +23,9 @@
   --anbu-font-body: 'Inter', system-ui, sans-serif;
   --anbu-radius-card: 14px;
   --anbu-radius-pill: 50px;
-  --anbu-shadow-sm: 0 2px 10px rgba(6, 43, 91, 0.05);
-  --anbu-shadow-md: 0 8px 24px rgba(6, 43, 91, 0.08);
-  --anbu-shadow-hover: 0 14px 36px rgba(6, 43, 91, 0.14);
+  --anbu-shadow-sm: 0 2px 10px rgba(0, 76, 147, 0.05);
+  --anbu-shadow-md: 0 8px 24px rgba(0, 76, 147, 0.08);
+  --anbu-shadow-hover: 0 14px 36px rgba(0, 76, 147, 0.14);
   --anbu-transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -234,7 +234,7 @@ h1, h2, h3, h4, h5, h6,
   color: #FFFFFF !important;
   border-color: var(--anbu-navy) !important;
   transform: translateY(-2px);
-  box-shadow: 0 4px 14px rgba(6, 43, 91, 0.15);
+  box-shadow: 0 4px 14px rgba(0, 76, 147, 0.15);
 }
 
 .anbu-portal-btn i {
@@ -267,7 +267,7 @@ h1, h2, h3, h4, h5, h6,
   background: var(--anbu-orange-hover) !important;
   color: #FFFFFF !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(234, 90, 6, 0.45);
+  box-shadow: 0 6px 20px rgba(218, 37, 28, 0.45);
 }
 
 /* Dropdown Menu */
@@ -302,7 +302,7 @@ h1, h2, h3, h4, h5, h6,
   gap: 8px;
   padding: 6px 16px;
   border-radius: var(--anbu-radius-pill);
-  background: rgba(234, 90, 6, 0.1);
+  background: rgba(218, 37, 28, 0.1);
   color: var(--anbu-orange);
   font-family: var(--anbu-font-heading);
   font-size: 13px;
@@ -325,7 +325,7 @@ h1, h2, h3, h4, h5, h6,
 .anbu-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--anbu-shadow-hover);
-  border-color: rgba(234, 90, 6, 0.35);
+  border-color: rgba(218, 37, 28, 0.35);
 }
 
 /* ── Footer ── */
@@ -416,7 +416,7 @@ h1, h2, h3, h4, h5, h6,
 .anbu-footer-review-btn:hover {
   background: var(--anbu-orange-hover) !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(234, 90, 6, 0.45);
+  box-shadow: 0 6px 18px rgba(218, 37, 28, 0.45);
 }
 
 /* ── Copyright Bar ── */
@@ -454,13 +454,13 @@ h1, h2, h3, h4, h5, h6,
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  background: #25D366;
+  background: #00923F;
   color: #FFFFFF !important;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 28px;
-  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+  box-shadow: 0 4px 16px rgba(0, 146, 63, 0.4);
   text-decoration: none;
   transition: var(--anbu-transition);
   animation: anbuWhatsappPulse 2s infinite;
@@ -468,19 +468,19 @@ h1, h2, h3, h4, h5, h6,
 
 .floating-whatsapp:hover {
   transform: scale(1.1);
-  background: #20ba5a;
-  box-shadow: 0 6px 22px rgba(37, 211, 102, 0.55);
+  background: #007532;
+  box-shadow: 0 6px 22px rgba(0, 146, 63, 0.55);
 }
 
 @keyframes anbuWhatsappPulse {
   0% {
-    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.65);
+    box-shadow: 0 0 0 0 rgba(0, 146, 63, 0.65);
   }
   70% {
-    box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+    box-shadow: 0 0 0 16px rgba(0, 146, 63, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    box-shadow: 0 0 0 0 rgba(0, 146, 63, 0);
   }
 }
 
@@ -512,7 +512,7 @@ h1, h2, h3, h4, h5, h6,
   background: var(--anbu-orange-hover) !important;
   color: #FFFFFF !important;
   transform: translateY(-3px) scale(1.05);
-  box-shadow: 0 8px 20px rgba(234, 90, 6, 0.45) !important;
+  box-shadow: 0 8px 20px rgba(218, 37, 28, 0.45) !important;
 }
 
 /* Hide old template floating bars */
@@ -553,7 +553,7 @@ h1, h2, h3, h4, h5, h6,
    UNIFIED RESPONSIVE FOOTER WITH DIVISION SITE LOGO (2026 BRAND STANDARD)
    ========================================================================== */
 .anbu-unified-footer {
-  background-color: #062B5B !important;
+  background-color: #004C93 !important;
   color: rgba(255, 255, 255, 0.7) !important;
   padding: 64px 0 48px !important;
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -649,7 +649,7 @@ h1, h2, h3, h4, h5, h6,
   bottom: 0 !important;
   width: 32px !important;
   height: 2.5px !important;
-  background: #F36A21 !important;
+  background: #DA251C !important;
   border-radius: 2px !important;
 }
 
@@ -707,8 +707,8 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .anbu-footer-social-link:hover {
-  background: #F36A21 !important;
-  border-color: #F36A21 !important;
+  background: #DA251C !important;
+  border-color: #DA251C !important;
   color: #FFFFFF !important;
   transform: translateY(-2px);
 }
@@ -734,7 +734,7 @@ h1, h2, h3, h4, h5, h6,
 
 .anbu-footer-link::before {
   content: "\203A";
-  color: #F36A21;
+  color: #DA251C;
   font-weight: 800;
   font-size: 1.15rem;
   line-height: 1;
@@ -775,7 +775,7 @@ h1, h2, h3, h4, h5, h6,
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #F36A21 !important;
+  background: #DA251C !important;
   color: #FFFFFF !important;
   font-family: 'Plus Jakarta Sans', sans-serif !important;
   font-weight: 600 !important;
@@ -785,20 +785,20 @@ h1, h2, h3, h4, h5, h6,
   border: none !important;
   cursor: pointer;
   text-decoration: none !important;
-  box-shadow: 0 4px 14px rgba(243, 106, 33, 0.3);
+  box-shadow: 0 4px 14px rgba(218, 37, 28, 0.3);
   transition: all 0.25s ease !important;
 }
 
 .anbu-footer-review-cta:hover {
-  background: #e05912 !important;
+  background: #B91E17 !important;
   color: #FFFFFF !important;
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(243, 106, 33, 0.45);
+  box-shadow: 0 6px 18px rgba(218, 37, 28, 0.45);
 }
 
 /* Copyright Bar */
 .anbu-unified-copyright {
-  background-color: #062B5B !important;
+  background-color: #004C93 !important;
   border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
   color: rgba(255, 255, 255, 0.5) !important;
   font-size: 0.825rem !important;
@@ -820,7 +820,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .anbu-copyright-highlight {
-  color: #F36A21 !important;
+  color: #DA251C !important;
   font-weight: 600 !important;
   text-decoration: none !important;
 }
