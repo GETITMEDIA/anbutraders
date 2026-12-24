@@ -3575,11 +3575,11 @@ a {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.14);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--primary-orange);
+  color: #FFFFFF;
   font-size: 18px;
   flex-shrink: 0;
 }
@@ -5622,30 +5622,21 @@ section,
 
 
 /* ==========================================================================
-   UNIFIED 2026 WHATSAPP FAB — RIGHT BOTTOM WITH BLINK & RADAR PULSE
+   UNIFIED 2026 WHATSAPP FAB — CLEAN CIRCLE WITH EXPANDING BORDER RING PULSE
    Consistent across Main Site, Paints, Sheets & Pipes, Steel & Cement
-   Uses exact Anbu Logo Green (#00923F / #007532) + White (#FFFFFF)
    ========================================================================== */
-@keyframes anbuWaFab2026 {
+@keyframes anbuWaOuterRing {
   0% {
     transform: scale(1);
-    box-shadow: 0 10px 26px rgba(0, 146, 63, 0.42), 0 0 0 0 rgba(0, 146, 63, 0.68);
-    filter: brightness(1);
-  }
-  35% {
-    transform: scale(1.07);
-    box-shadow: 0 14px 32px rgba(0, 146, 63, 0.56), 0 0 0 12px rgba(0, 146, 63, 0.22);
-    filter: brightness(1.18);
+    opacity: 0.45;
   }
   70% {
-    transform: scale(1);
-    box-shadow: 0 10px 26px rgba(0, 146, 63, 0.42), 0 0 0 20px rgba(0, 146, 63, 0);
-    filter: brightness(1);
+    transform: scale(1.48);
+    opacity: 0;
   }
   100% {
-    transform: scale(1);
-    box-shadow: 0 10px 26px rgba(0, 146, 63, 0.42), 0 0 0 0 rgba(0, 146, 63, 0);
-    filter: brightness(1);
+    transform: scale(1.48);
+    opacity: 0;
   }
 }
 
@@ -5661,47 +5652,61 @@ section,
   height: 58px !important;
   min-width: 58px !important;
   min-height: 58px !important;
+  padding: 0 !important;
   border-radius: 50% !important;
-  background: linear-gradient(145deg, #00923F 0%, #007532 100%) !important;
+  background: #00923F !important;
   color: #FFFFFF !important;
-  border: 2px solid rgba(255, 255, 255, 0.35) !important;
+  border: none !important;
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  font-size: 29px !important;
+  font-size: 30px !important;
   line-height: 1 !important;
   text-decoration: none !important;
   z-index: 9999 !important;
   pointer-events: auto !important;
   cursor: pointer !important;
-  box-shadow: 0 10px 26px rgba(0, 146, 63, 0.42) !important;
-  animation: anbuWaFab2026 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite !important;
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, filter 0.25s ease !important;
+  box-shadow: 0 8px 22px rgba(0, 146, 63, 0.35) !important;
+  animation: none !important;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease !important;
   margin: 0 !important;
-  padding: 0 !important;
+  overflow: visible !important;
+}
+
+.floating-whatsapp::before,
+.btn-floating-whatsapp::before,
+.anbu-floating-whatsapp::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 50% !important;
+  background: #00923F !important;
+  z-index: -1 !important;
+  animation: anbuWaOuterRing 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite !important;
+  pointer-events: none !important;
+}
+
+.floating-whatsapp::after,
+.btn-floating-whatsapp::after,
+.anbu-floating-whatsapp::after {
+  content: none !important;
+  display: none !important;
 }
 
 .floating-whatsapp:hover,
 .btn-floating-whatsapp:hover,
 .anbu-floating-whatsapp:hover {
-  animation: none !important;
-  transform: translateY(-4px) scale(1.12) !important;
-  box-shadow: 0 16px 36px rgba(0, 146, 63, 0.60), 0 0 0 6px rgba(0, 146, 63, 0.20) !important;
-  filter: brightness(1.10) !important;
+  transform: scale(1.08) !important;
+  box-shadow: 0 12px 28px rgba(0, 146, 63, 0.5) !important;
   color: #FFFFFF !important;
-}
-
-.floating-whatsapp:focus-visible,
-.btn-floating-whatsapp:focus-visible,
-.anbu-floating-whatsapp:focus-visible {
-  outline: 3px solid rgba(0, 146, 63, 0.55) !important;
-  outline-offset: 4px !important;
 }
 
 .floating-whatsapp i,
 .btn-floating-whatsapp i,
 .anbu-floating-whatsapp i {
-  font-size: 29px !important;
+  font-size: 30px !important;
   line-height: 1 !important;
   color: #FFFFFF !important;
   display: inline-flex !important;
@@ -5744,9 +5749,10 @@ section,
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .floating-whatsapp,
-  .btn-floating-whatsapp,
-  .anbu-floating-whatsapp {
+  .floating-whatsapp::before,
+  .btn-floating-whatsapp::before,
+  .anbu-floating-whatsapp::before {
     animation: none !important;
+    opacity: 0 !important;
   }
 }

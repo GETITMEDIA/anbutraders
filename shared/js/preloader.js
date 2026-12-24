@@ -40,6 +40,18 @@
     // Reduced motion preference check
     var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    // Skip preloader if navigating directly to a section hash (e.g. index.html#products)
+    if (window.location.hash && window.location.hash.length > 1) {
+      dismissImmediately();
+      var hashTarget = document.querySelector(window.location.hash);
+      if (hashTarget) {
+        setTimeout(function () {
+          hashTarget.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 50);
+      }
+      return;
+    }
+
     // Lock scrolling and preserve top position
     document.documentElement.classList.add('anbu-preloader-active');
     document.body.classList.add('anbu-preloader-active');
